@@ -1,14 +1,6 @@
-# NAME: Meta
-# AUTHOR: Generated with reference to blackmatrix7/ios_rule_script
-# REPO: https://github.com/blackmatrix7/ios_rule_script
 # DESCRIPTION: Meta Platforms 全系服务分流规则
-# 覆盖: Facebook / Instagram / WhatsApp / Messenger /
-#        Threads / Oculus / Quest / Workplace /
-#        Meta 广告 / CDN 基础设施 / Meta AI
-# 建议策略: 代理
-
+# 覆盖: Facebook / Instagram / WhatsApp / Messenger / Threads / Oculus / Quest / Workplace / Meta 广告 / CDN 基础设施 / Meta AI
 payload:
-  # ==============================
   # Meta / Facebook 核心域
   # ==============================
   - DOMAIN-SUFFIX,meta.com
