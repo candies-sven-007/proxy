@@ -149,3 +149,7 @@ payload:
   - DOMAIN,turn3.voip.signal.org
   - DOMAIN,us.relay.metered.ca
   - DOMAIN,ws-turn1.xirsys.com
+
+  # --- 2026-11-30 08:57 +08 ---
+  - DOMAIN,stun.cloudflare.com
+  - DOMAIN,stun.turnix.io

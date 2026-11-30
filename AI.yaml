@@ -1050,3 +1050,13 @@ payload:
   - PROCESS-NAME,Wisp
   - PROCESS-NAME,Whisp
   - PROCESS-NAME,Snibl
+
+  # --- 2026-11-30 08:57 +08 ---
+  - DOMAIN-SUFFIX,beacon.sh
+  - DOMAIN-SUFFIX,builditomi.com
+  - DOMAIN-SUFFIX,gilddata.com
+  - DOMAIN-SUFFIX,lumexaai.com
+  - DOMAIN-SUFFIX,plurality.network
+  - DOMAIN-SUFFIX,rerun.build
+  - PROCESS-NAME,beacon
+  - PROCESS-NAME,omi
