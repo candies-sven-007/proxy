@@ -180,3 +180,6 @@ payload:
   - PROCESS-NAME,bilibili.exe  # Windows + 哔哩哔哩 PC 客户端运行进程
   - PROCESS-NAME,livehime.exe  # Windows + 哔哩哔哩直播姬 PC 开播端进程（另有真实 Mihomo 配置在用此值佐证：linux.do topic 2515952）
   - PROCESS-NAME,com.bilibili.bilibiliPC  # macOS + 官方 Mac 客户端 bundle ID
+  # --- 2026-12-02 08:58 +08 ---
+  - DOMAIN-SUFFIX,biligames.com
+  - DOMAIN-SUFFIX,bilibiligame.com

@@ -159,3 +159,16 @@ payload:
   - PROCESS-NAME,com.dragon.read.oversea.gp  # Android + 番茄小说海外 GP 变体
   - PROCESS-NAME,com.phoenix.read  # Android + 红果短剧 Hongguo
   - PROCESS-NAME,com.bd.nproject  # Android + iOS（同一字符串）+ Lemon8
+  # --- 2026-12-02 08:58 +08 ---
+  - DOMAIN-SUFFIX,tiktok.com
+  - DOMAIN-SUFFIX,tiktokcdn.com
+  - DOMAIN-SUFFIX,tiktokcdn-us.com
+  - DOMAIN-SUFFIX,tiktokv.com
+  - DOMAIN-SUFFIX,tiktokcdn-eu.com
+  - DOMAIN-SUFFIX,tiktokcdn-in.com
+  - DOMAIN-SUFFIX,isnssdk.com
+  - DOMAIN-SUFFIX,tiktokglobalshop.com
+  - DOMAIN-SUFFIX,tiktok.net
+  - DOMAIN-SUFFIX,tiktok.in
+  - DOMAIN-SUFFIX,tiktokshop.com
+  - DOMAIN-SUFFIX,tiktokforbusiness.com

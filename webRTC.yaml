@@ -153,3 +153,12 @@ payload:
   # --- 2026-11-30 08:57 +08 ---
   - DOMAIN,stun.cloudflare.com
   - DOMAIN,stun.turnix.io
+  # --- 2026-12-02 08:58 +08 ---
+  - DOMAIN,stun.daily.co
+  - DOMAIN,stun.livekit.cloud
+  - DOMAIN,turn.livekit.cloud
+  - DOMAIN,stun.3cx.com
+  - DOMAIN,stun2.3cx.com
+  - DOMAIN,stun3.3cx.com
+  - DOMAIN,stun4.3cx.com
+  - DOMAIN,stun-eu.3cx.com

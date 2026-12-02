@@ -1060,3 +1060,47 @@ payload:
   - DOMAIN-SUFFIX,rerun.build
   - PROCESS-NAME,beacon
   - PROCESS-NAME,omi
+  # --- 2026-12-02 08:58 +08 ---
+  - DOMAIN-SUFFIX,luma.ai
+  - DOMAIN-SUFFIX,hedra.com
+  - DOMAIN-SUFFIX,kling.ai
+  - DOMAIN-SUFFIX,dezgo.com
+  - DOMAIN-SUFFIX,openai.fm
+  - DOMAIN-SUFFIX,trae.cn
+  - DOMAIN-SUFFIX,clawd.bot
+  - DOMAIN-SUFFIX,molt.bot
+  - DOMAIN-SUFFIX,aleph-alpha.com
+  - DOMAIN-SUFFIX,hyperbolic.xyz
+  - DOMAIN-SUFFIX,friendli.ai
+  - DOMAIN-SUFFIX,requesty.ai
+  - DOMAIN-SUFFIX,aimlapi.com
+  - DOMAIN-SUFFIX,kluster.ai
+  - DOMAIN-SUFFIX,nastia.ai
+  - DOMAIN-SUFFIX,atlasworkspace.ai
+  - DOMAIN-SUFFIX,zhipu.ai
+  - DOMAIN-SUFFIX,minimaxi.com
+  - DOMAIN-SUFFIX,sand.ai
+  - DOMAIN-SUFFIX,kie.ai
+  - DOMAIN-SUFFIX,vizard.ai
+  - DOMAIN-SUFFIX,klap.app
+  - DOMAIN-SUFFIX,opusclip.com
+  - DOMAIN-SUFFIX,rankhog.com
+  - DOMAIN-SUFFIX,motionflare.com
+  - DOMAIN-SUFFIX,hydrilla.ai
+  - DOMAIN-SUFFIX,three.dev
+  - DOMAIN-SUFFIX,shot.video
+  - DOMAIN-SUFFIX,deepgram.com
+  - DOMAIN-SUFFIX,stablecog.com
+  - DOMAIN-SUFFIX,pimeyes.com
+  - DOMAIN-SUFFIX,grok.x.ai
+  - DOMAIN-SUFFIX,remove.bg
+  - PROCESS-NAME,ai.lumalabs.bike
+  - PROCESS-NAME,kling.ai.video.chat
+  - PROCESS-NAME,Trae
+  - PROCESS-NAME,Dia
+  - PROCESS-NAME,Comet
+  - PROCESS-NAME,Atlas
+  - PROCESS-NAME,openclaw
+  - PROCESS-NAME,pro.opus.clip
+  - PROCESS-NAME,ai.vizard.ios
+  - PROCESS-NAME,ai.vizard.android

@@ -161,3 +161,8 @@ payload:
   - DOMAIN,whatsmyip.net
   - DOMAIN,whoer.org
   - DOMAIN,wtfismyip.net
+  # --- 2026-12-02 08:58 +08 ---
+  - DOMAIN,myip.wtf
+  - DOMAIN,whatismyip.net
+  - DOMAIN,test-ipv6.com
+  - DOMAIN,ipv6-test.com

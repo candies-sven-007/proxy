@@ -439,3 +439,16 @@ payload:
   - PROCESS-NAME,com.facebook.talk  # Android + Messenger Kids
   - PROCESS-NAME,OVRRedir  # Windows + Oculus/Meta Horizon PC 运行时（OVRRedir.exe，与已有的 OVRServer_x64、OculusClient 同目录同系列，用无扩展名形式与现有条目风格一致）
   - PROCESS-NAME,OVRServiceLauncher  # Windows + Oculus/Meta Horizon PC 运行时（OVRServiceLauncher.exe，OVRService 服务启动器）
+  # --- 2026-12-02 08:58 +08 ---
+  - DOMAIN-SUFFIX,getsupernatural.com
+  - DOMAIN-SUFFIX,realitylabs.com
+  - DOMAIN-SUFFIX,bigboxvr.com
+  - PROCESS-NAME,com.facebook.Facebook
+  - PROCESS-NAME,com.burbn.instagram
+  - PROCESS-NAME,net.whatsapp.WhatsApp
+  - PROCESS-NAME,com.facebook.Messenger
+  - PROCESS-NAME,com.burbn.barcelona
+  - PROCESS-NAME,net.whatsapp.WhatsAppSMB
+  - PROCESS-NAME,com.facebook.stellaapp
+  - PROCESS-NAME,com.facebook.hatch
+  - PROCESS-NAME,com.facebook.PageAdminApp

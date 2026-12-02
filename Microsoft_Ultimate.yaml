@@ -1279,3 +1279,11 @@ payload:
   - PROCESS-NAME,com.microsoft.planner  # Android + Planner
   - PROCESS-NAME,com.microsoft.whiteboard.publicpreview  # Android + Whiteboard
   - PROCESS-NAME,com.microsoft.stream  # Android + Stream (RETIRED)
+  # --- 2026-12-02 08:58 +08 ---
+  - DOMAIN-SUFFIX,dynamics365.com
+  - DOMAIN-SUFFIX,microsoftazure.com
+  - DOMAIN-SUFFIX,windows365.com
+  - PROCESS-NAME,com.microsoft.loop
+  - PROCESS-NAME,com.microsoft.azure
+  - PROCESS-NAME,com.ms.office365admin
+  - PROCESS-NAME,com.microsoft.o365shdmobileapp
