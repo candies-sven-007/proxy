@@ -1,8 +1,71 @@
 # VoWiFi / Wi-Fi Calling Rules by Country
-# Merged, validated and case-insensitively deduplicated from the four source snapshots.
+# Total: 517 verified rules across 140 countries/regions.
+# Merged, live-DNS-verified (public IPv4/IPv6), and case-insensitively deduplicated.
+# Sources: Original VoWifi.yaml + Apple Carrier Bundles (Simer 1.2.6) + 3GPP ePDG live verification.
 
 # ============================================================
-# 🇺🇸 US - United States Wi-Fi Calling Rules (27)
+# 🇮🇳 IN - India Wi-Fi Calling Rules (48)
+# ============================================================
+
+# Bharti Airtel (21 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc016.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc031.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc040.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc045.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc049.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc051.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc052.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc053.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc055.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc056.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc070.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc090.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc092.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc093.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc094.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc095.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc096.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc097.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc098.mcc404.pub.3gppnetwork.org
+# Reliance Jio (21 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc854.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc855.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc856.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc857.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc858.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc859.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc860.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc861.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc862.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc863.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc864.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc865.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc866.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc867.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc868.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc869.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc870.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc871.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc872.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc873.mcc405.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc874.mcc405.pub.3gppnetwork.org
+# AIRTEL (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc404.pub.3gppnetwork.org
+# BSNL (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc034.mcc404.pub.3gppnetwork.org
+# IDEA (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc022.mcc404.pub.3gppnetwork.org
+# Jio (1 rule)
+DOMAIN-SUFFIX,vowifi.jio.com
+# RJIL (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc840.mcc405.pub.3gppnetwork.org
+# Vodafone (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc086.mcc404.pub.3gppnetwork.org
+
+# ============================================================
+# 🇺🇸 US - United States Wi-Fi Calling Rules (40)
 # ============================================================
 
 # Generic IR92 (9 rules)
@@ -15,49 +78,77 @@ DOMAIN-SUFFIX,epdg.epc.mnc580.mcc310.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc650.mcc311.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc720.mcc312.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.pinecellular.com
-# T-Mobile (4 rules)
+# T-Mobile (5 rules)
 DOMAIN-SUFFIX,epdg.epc.mnc210.mcc310.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc240.mcc310.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc310.mcc310.pub.3gppnetwork.org
+DOMAIN-SUFFIX,ss.epdg.epc.geo.mnc260.mcc310.pub.3gppnetwork.org
+# ASTCA (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc120.mcc313.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc780.mcc311.pub.3gppnetwork.org
 # AT&T (2 rules)
 DOMAIN-SUFFIX,epdg.epc.att.net
 DOMAIN-SUFFIX,epdg.epc.firstnet.com
 # Sprint (2 rules)
 DOMAIN-SUFFIX,epdg.epc.mnc120.mcc310.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc530.mcc312.pub.3gppnetwork.org
-# ASTCA (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc120.mcc313.pub.3gppnetwork.org
 # Altice (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc390.mcc313.pub.3gppnetwork.org
 # Altice / GCI / GTA / Generic IR92 / USCC (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc000.mcc311.pub.3gppnetwork.org
 # Appalachian (1 rule)
 DOMAIN-SUFFIX,epdg.myawi.com
+# C Spire (1 rule)
+DOMAIN-SUFFIX,epdg.vowifi.cspire.com
 # Cellcommno (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc840.mcc311.pub.3gppnetwork.org
 # Cspire (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc230.mcc311.pub.3gppnetwork.org
 # Dish (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc340.mcc313.pub.3gppnetwork.org
+# GCI / ACS (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc370.mcc311.pub.3gppnetwork.org
+# GTA Guam (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc140.mcc310.pub.3gppnetwork.org
 # ITE (1 rule)
 DOMAIN-SUFFIX,epdg.pti.mnc110.mcc310.pub.3gppnetwork.org
+# Nemont Wireless (1 rule)
+DOMAIN-SUFFIX,epdgn.epc.mnc480.mcc312.pub.3gppnetwork.org
+# Nex-Tech Wireless (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc420.mcc312.pub.3gppnetwork.org
+# Panhandle (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc530.mcc311.pub.3gppnetwork.org
+# Southern Linc / Generic IR92 (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc720.mcc314.pub.3gppnetwork.org
+# T-Mobile / MVNO (1 rule)
+DOMAIN-SUFFIX,ss.epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
+# Tango / Dish (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc770.mcc313.pub.3gppnetwork.org
 # Union (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc020.mcc310.pub.3gppnetwork.org
+# UScellular (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc580.mcc311.pub.3gppnetwork.org
 # Verizon (1 rule)
 DOMAIN-SUFFIX,wo.vzwwo.com
+# Viya USVI (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc320.mcc311.pub.3gppnetwork.org
 
 # ============================================================
-# 🇬🇧 GB - United Kingdom Wi-Fi Calling Rules (11)
+# 🇬🇧 GB - United Kingdom Wi-Fi Calling Rules (14)
 # ============================================================
 
-# BTOP / EE / Virgin (1 rule)
+# BTOP / EE / Virgin (2 rules)
 DOMAIN-SUFFIX,epdg.epc.mnc030.mcc234.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc033.mcc234.pub.3gppnetwork.org
 # EEESN (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc071.mcc234.pub.3gppnetwork.org
+# JT (Jersey Telecom) (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc050.mcc234.pub.3gppnetwork.org
 # Lebara (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc087.mcc234.pub.3gppnetwork.org
+# Manx Telecom (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc058.mcc234.pub.3gppnetwork.org
 # Sky (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc057.mcc234.pub.3gppnetwork.org
 # Spusu (1 rule)
@@ -76,7 +167,7 @@ DOMAIN-SUFFIX,epdg.epc.mnc038.mcc234.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc015.mcc234.pub.3gppnetwork.org
 
 # ============================================================
-# 🇷🇺 RU - Russian Federation Wi-Fi Calling Rules (10)
+# 🇷🇺 RU - Russian Federation Wi-Fi Calling Rules (11)
 # ============================================================
 
 # Motiv (2 rules)
@@ -86,18 +177,62 @@ DOMAIN-SUFFIX,epdg.motivtelecom.ru
 DOMAIN-SUFFIX,epdg.epc.mnc019.mcc250.pub.3gppnetwork.org
 # Beeline (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc099.mcc250.pub.3gppnetwork.org
-# MTS (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc250.pub.3gppnetwork.org
 # Mega Fon (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc250.pub.3gppnetwork.org
+# MTS (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc250.pub.3gppnetwork.org
 # NTC (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc016.mcc250.pub.3gppnetwork.org
 # Sberbank-Telecom (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc050.mcc250.pub.3gppnetwork.org
-# TELE2 (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc020.mcc250.pub.3gppnetwork.org
 # Tattelecom (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc027.mcc250.pub.3gppnetwork.org
+# TELE2 (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc020.mcc250.pub.3gppnetwork.org
+# Yota / MegaFon (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc011.mcc250.pub.3gppnetwork.org
+
+# ============================================================
+# 🇧🇷 BR - Brazil Wi-Fi Calling Rules (9)
+# ============================================================
+
+# Vivo (4 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc006.mcc724.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc724.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc011.mcc724.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc023.mcc724.pub.3gppnetwork.org
+# Americanet (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc026.mcc724.pub.3gppnetwork.org
+# Brisanet (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc077.mcc724.pub.3gppnetwork.org
+# Claro (1 rule)
+DOMAIN-SUFFIX,epdg.ims.mnc005.mcc724.pub.3gppnetwork.org
+# Datora / MVNO (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc018.mcc724.pub.3gppnetwork.org
+# Unifique (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc029.mcc724.pub.3gppnetwork.org
+
+# ============================================================
+# 🇪🇸 ES - Spain Wi-Fi Calling Rules (9)
+# ============================================================
+
+# Vodafone (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc214.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc006.mcc214.pub.3gppnetwork.org
+# Digi (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc022.mcc214.pub.3gppnetwork.org
+# Movistar (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc007.mcc214.pub.3gppnetwork.org
+# Orange (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc214.pub.3gppnetwork.org
+# PTV (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc015.mcc214.pub.3gppnetwork.org
+# Telefonica (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc014.mcc214.pub.3gppnetwork.org
+# Telefonica / Movistar (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc005.mcc214.pub.3gppnetwork.org
+# Yoigo / MasMovil (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc004.mcc214.pub.3gppnetwork.org
 
 # ============================================================
 # 🇫🇷 FR - France Wi-Fi Calling Rules (9)
@@ -128,10 +263,10 @@ DOMAIN-SUFFIX,epdg.epc.mnc010.mcc208.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc610.mcc302.pub.3gppnetwork.org
 # ESK (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc270.mcc302.pub.3gppnetwork.org
-# RWC (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc370.mcc302.pub.3gppnetwork.org
 # Rogers (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc720.mcc302.pub.3gppnetwork.org
+# RWC (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc370.mcc302.pub.3gppnetwork.org
 # Sask Tel (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc780.mcc302.pub.3gppnetwork.org
 # Shaw (1 rule)
@@ -163,32 +298,34 @@ DOMAIN-SUFFIX,epdg.epc.mnc009.mcc425.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc021.mcc425.pub.3gppnetwork.org
 
 # ============================================================
-# 🇪🇸 ES - Spain Wi-Fi Calling Rules (7)
+# 🇵🇰 PK - Pakistan Wi-Fi Calling Rules (8)
 # ============================================================
 
-# Vodafone (2 rules)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc214.pub.3gppnetwork.org
-DOMAIN-SUFFIX,epdg.epc.mnc006.mcc214.pub.3gppnetwork.org
-# Digi (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc022.mcc214.pub.3gppnetwork.org
-# Movistar (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc007.mcc214.pub.3gppnetwork.org
-# Orange (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc003.mcc214.pub.3gppnetwork.org
-# PTV (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc015.mcc214.pub.3gppnetwork.org
-# Telefonica (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc014.mcc214.pub.3gppnetwork.org
+# Telenor (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc006.mcc410.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc006.mcc410.pub.3gppnetwork.org
+# Zong (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc004.mcc410.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc004.mcc410.pub.3gppnetwork.org
+# Jazz (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc410.3gppnetwork.org
+# Jazz (Mobilink) (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc410.pub.3gppnetwork.org
+# Jazz (Warid) (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc007.mcc410.pub.3gppnetwork.org
+# Ufone (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc410.3gppnetwork.org
 
 # ============================================================
-# 🇨🇭 CH - Switzerland Wi-Fi Calling Rules (6)
+# 🇨🇭 CH - Switzerland Wi-Fi Calling Rules (7)
 # ============================================================
 
+# Salt (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc228.pub.3gppnetwork.org
+DOMAIN-SUFFIX,voice.salt.ch
 # UPC (2 rules)
 DOMAIN-SUFFIX,epdg-ch.upcmobile.com
 DOMAIN-SUFFIX,epdg.epc.mnc053.mcc228.pub.3gppnetwork.org
-# Salt (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc003.mcc228.pub.3gppnetwork.org
 # Spusu (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc071.mcc228.pub.3gppnetwork.org
 # Sunrise (1 rule)
@@ -197,21 +334,57 @@ DOMAIN-SUFFIX,epdg.epc.mnc002.mcc228.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc228.pub.3gppnetwork.org
 
 # ============================================================
-# 🇮🇳 IN - India Wi-Fi Calling Rules (6)
+# 🇮🇹 IT - Italy Wi-Fi Calling Rules (7)
 # ============================================================
 
-# AIRTEL (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc010.mcc404.pub.3gppnetwork.org
-# BSNL (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc034.mcc404.pub.3gppnetwork.org
-# IDEA (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc022.mcc404.pub.3gppnetwork.org
-# Jio (1 rule)
-DOMAIN-SUFFIX,vowifi.jio.com
-# RJIL (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc840.mcc405.pub.3gppnetwork.org
+# Fastweb (1 rule)
+DOMAIN-SUFFIX,epdg.fastweb.it
+# Iliad (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc050.mcc222.pub.3gppnetwork.org
+# Spusu (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc056.mcc222.pub.3gppnetwork.org
+# Tim (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc222.pub.3gppnetwork.org
 # Vodafone (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc086.mcc404.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc222.pub.3gppnetwork.org
+# WindTre (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc099.mcc222.pub.3gppnetwork.org
+# WindTre / Very (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc088.mcc222.pub.3gppnetwork.org
+
+# ============================================================
+# 🇩🇪 DE - Germany Wi-Fi Calling Rules (6)
+# ============================================================
+
+# 1&1 (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc023.mcc262.pub.3gppnetwork.org
+# Lebara (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc014.mcc262.pub.3gppnetwork.org
+# O2 / Telefonica (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc007.mcc262.pub.3gppnetwork.org
+# Telefonica (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc262.pub.3gppnetwork.org
+# Telekom (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc262.pub.3gppnetwork.org
+# Vodafone (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc262.pub.3gppnetwork.org
+
+# ============================================================
+# 🇭🇰 HK - Hong Kong Wi-Fi Calling Rules (6)
+# ============================================================
+
+# 3 HK (1 rule)
+DOMAIN-SUFFIX,wlan.three.com.hk
+# CMHK (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc012.mcc454.pub.3gppnetwork.org
+# CSL / PCCW (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc000.mcc454.pub.3gppnetwork.org
+# CUHK (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc007.mcc454.pub.3gppnetwork.org
+# PCCW / csl / 1010 (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc019.mcc454.pub.3gppnetwork.org
+# Smar Tone (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc006.mcc454.pub.3gppnetwork.org
 
 # ============================================================
 # 🇲🇾 MY - Malaysia Wi-Fi Calling Rules (6)
@@ -248,6 +421,22 @@ DOMAIN-SUFFIX,epdg.epc.mnc016.mcc204.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc004.mcc204.pub.3gppnetwork.org
 
 # ============================================================
+# 🇸🇦 SA - Saudi Arabia Wi-Fi Calling Rules (6)
+# ============================================================
+
+# Mobily (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc420.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.mobily.com.sa
+# Salam (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc009.mcc420.pub.3gppnetwork.org
+# STC (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc420.pub.3gppnetwork.org
+# Virgin (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc005.mcc420.pub.3gppnetwork.org
+# Zain (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc004.mcc420.pub.3gppnetwork.org
+
+# ============================================================
 # 🇸🇪 SE - Sweden Wi-Fi Calling Rules (6)
 # ============================================================
 
@@ -265,6 +454,52 @@ DOMAIN-SUFFIX,epdg.epc.mnc001.mcc240.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc008.mcc240.pub.3gppnetwork.org
 
 # ============================================================
+# 🇻🇳 VN - Viet Nam Wi-Fi Calling Rules (6)
+# ============================================================
+
+# MobiFone (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc452.pub.3gppnetwork.org
+DOMAIN-SUFFIX,witalkios.mobifone.vn
+# Mobifone (1 rule)
+DOMAIN-SUFFIX,vowifi.mobifone.vn
+# Vietnamobile (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc005.mcc425.pub.3gppnetwork.org
+# Viettel (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc004.mcc452.pub.3gppnetwork.org
+# Vinaphone (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc452.pub.3gppnetwork.org
+
+# ============================================================
+# 🇦🇷 AR - Argentina Wi-Fi Calling Rules (5)
+# ============================================================
+
+# Claro (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc310.mcc722.pub.3gppnetwork.org
+# Movistar (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc007.mcc722.pub.3gppnetwork.org
+# Movistar / Tuenti (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc722.pub.3gppnetwork.org
+# Personal (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc034.mcc722.pub.3gppnetwork.org
+# Tuenti (1 rule)
+IP-CIDR,186.143.132.125/32,no-resolve
+
+# ============================================================
+# 🇦🇹 AT - Austria Wi-Fi Calling Rules (5)
+# ============================================================
+
+# 3 (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc232.pub.3gppnetwork.org
+# A1 (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc232.pub.3gppnetwork.org
+# Drei / One (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc005.mcc232.pub.3gppnetwork.org
+# MASS (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc017.mcc232.pub.3gppnetwork.org
+# Tmobile (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc232.pub.3gppnetwork.org
+
+# ============================================================
 # 🇧🇪 BE - Belgium Wi-Fi Calling Rules (5)
 # ============================================================
 
@@ -280,79 +515,46 @@ DOMAIN-SUFFIX,epdg.epc.mnc001.mcc206.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc014.mcc206.pub.3gppnetwork.org
 
 # ============================================================
-# 🇧🇷 BR - Brazil Wi-Fi Calling Rules (5)
+# 🇨🇴 CO - Colombia Wi-Fi Calling Rules (5)
 # ============================================================
 
-# Americanet (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc026.mcc724.pub.3gppnetwork.org
-# Brisanet (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc077.mcc724.pub.3gppnetwork.org
+# Tigo (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc103.mcc732.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc111.mcc732.pub.3gppnetwork.org
 # Claro (1 rule)
-DOMAIN-SUFFIX,epdg.ims.mnc005.mcc724.pub.3gppnetwork.org
-# Unifique (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc029.mcc724.pub.3gppnetwork.org
-# Vivo (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc006.mcc724.pub.3gppnetwork.org
-
-# ============================================================
-# 🇩🇪 DE - Germany Wi-Fi Calling Rules (5)
-# ============================================================
-
-# 1&1 (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc023.mcc262.pub.3gppnetwork.org
-# Lebara (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc014.mcc262.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.ims.mnc101.mcc732.pub.3gppnetwork.org
 # Telefonica (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc003.mcc262.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc123.mcc732.pub.3gppnetwork.org
+# Wom (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc360.mcc732.pub.3gppnetwork.org
+
+# ============================================================
+# 🇮🇪 IE - Ireland Wi-Fi Calling Rules (5)
+# ============================================================
+
+# Vodafone (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc272.pub.3gppnetwork.org
+# Eir (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc272.pub.3gppnetwork.org
+# Sky (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc025.mcc272.pub.3gppnetwork.org
+# Three (1 rule)
+DOMAIN-SUFFIX,epdg.three.ie
+
+# ============================================================
+# 🇸🇮 SI - Slovenia Wi-Fi Calling Rules (5)
+# ============================================================
+
+# Telemach (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc637.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc070.mcc293.pub.3gppnetwork.org
+# A1 (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc040.mcc293.pub.3gppnetwork.org
+# T2 (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc064.mcc293.pub.3gppnetwork.org
 # Telekom (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc262.pub.3gppnetwork.org
-# Vodafone (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc002.mcc262.pub.3gppnetwork.org
-
-# ============================================================
-# 🇭🇰 HK - Hong Kong Wi-Fi Calling Rules (5)
-# ============================================================
-
-# 3 HK (1 rule)
-DOMAIN-SUFFIX,wlan.three.com.hk
-# CMHK (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc012.mcc454.pub.3gppnetwork.org
-# CSL / PCCW (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc000.mcc454.pub.3gppnetwork.org
-# CUHK (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc007.mcc454.pub.3gppnetwork.org
-# Smar Tone (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc006.mcc454.pub.3gppnetwork.org
-
-# ============================================================
-# 🇮🇹 IT - Italy Wi-Fi Calling Rules (5)
-# ============================================================
-
-# Fastweb (1 rule)
-DOMAIN-SUFFIX,epdg.fastweb.it
-# Iliad (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc050.mcc222.pub.3gppnetwork.org
-# Spusu (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc056.mcc222.pub.3gppnetwork.org
-# Tim (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc222.pub.3gppnetwork.org
-# Vodafone (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc010.mcc222.pub.3gppnetwork.org
-
-# ============================================================
-# 🇸🇦 SA - Saudi Arabia Wi-Fi Calling Rules (5)
-# ============================================================
-
-# Mobily (1 rule)
-DOMAIN-SUFFIX,epdg.mobily.com.sa
-# STC (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc420.pub.3gppnetwork.org
-# Salam (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc009.mcc420.pub.3gppnetwork.org
-# Virgin (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc005.mcc420.pub.3gppnetwork.org
-# Zain (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc004.mcc420.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc041.mcc293.pub.3gppnetwork.org
 
 # ============================================================
 # 🇿🇦 ZA - South Africa Wi-Fi Calling Rules (5)
@@ -370,41 +572,15 @@ DOMAIN-SUFFIX,epdg.epc.mnc002.mcc655.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc655.pub.3gppnetwork.org
 
 # ============================================================
-# 🇦🇷 AR - Argentina Wi-Fi Calling Rules (4)
-# ============================================================
-
-# Claro (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc310.mcc722.pub.3gppnetwork.org
-# Movistar (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc007.mcc722.pub.3gppnetwork.org
-# Personal (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc034.mcc722.pub.3gppnetwork.org
-# Tuenti (1 rule)
-IP-CIDR,186.143.132.125/32,no-resolve
-
-# ============================================================
-# 🇦🇹 AT - Austria Wi-Fi Calling Rules (4)
-# ============================================================
-
-# 3 (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc010.mcc232.pub.3gppnetwork.org
-# A1 (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc232.pub.3gppnetwork.org
-# MASS (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc017.mcc232.pub.3gppnetwork.org
-# Tmobile (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc003.mcc232.pub.3gppnetwork.org
-
-# ============================================================
 # 🇦🇺 AU - Australia Wi-Fi Calling Rules (4)
 # ============================================================
 
 # Optus (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc505.pub.3gppnetwork.org
-# TPG (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc014.mcc505.pub.3gppnetwork.org
 # Telstra (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc505.pub.3gppnetwork.org
+# TPG (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc014.mcc505.pub.3gppnetwork.org
 # Vodafone (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc003.mcc505.pub.3gppnetwork.org
 
@@ -435,19 +611,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc002.mcc730.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc009.mcc730.pub.3gppnetwork.org
 
 # ============================================================
-# 🇨🇴 CO - Colombia Wi-Fi Calling Rules (4)
-# ============================================================
-
-# Claro (1 rule)
-DOMAIN-SUFFIX,epdg.ims.mnc101.mcc732.pub.3gppnetwork.org
-# Telefonica (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc123.mcc732.pub.3gppnetwork.org
-# Tigo (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc103.mcc732.pub.3gppnetwork.org
-# Wom (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc360.mcc732.pub.3gppnetwork.org
-
-# ============================================================
 # 🇩🇰 DK - Denmark Wi-Fi Calling Rules (4)
 # ============================================================
 
@@ -474,6 +637,18 @@ DOMAIN-SUFFIX,epdg.epc.mnc002.mcc602.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc004.mcc602.pub.3gppnetwork.org
 
 # ============================================================
+# 🇬🇵 GP - Guadeloupe / Martinique / French Guiana Wi-Fi Calling Rules (4)
+# ============================================================
+
+# Free Caraibe (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc004.mcc340.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc009.mcc340.pub.3gppnetwork.org
+# Digicel Antilles-Guyane (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc020.mcc340.pub.3gppnetwork.org
+# SFR Caraibe (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc340.pub.3gppnetwork.org
+
+# ============================================================
 # 🇭🇺 HU - Hungary Wi-Fi Calling Rules (4)
 # ============================================================
 
@@ -487,17 +662,29 @@ DOMAIN-SUFFIX,epdg.epc.mnc001.mcc216.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc070.mcc216.pub.3gppnetwork.org
 
 # ============================================================
-# 🇮🇪 IE - Ireland Wi-Fi Calling Rules (4)
+# 🇮🇩 ID - Indonesia Wi-Fi Calling Rules (4)
 # ============================================================
 
-# Eir (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc003.mcc272.pub.3gppnetwork.org
-# Sky (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc025.mcc272.pub.3gppnetwork.org
-# Three (1 rule)
-DOMAIN-SUFFIX,epdg.three.ie
-# Vodafone (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc234.pub.3gppnetwork.org
+# Indosat Ooredoo Hutchison (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc510.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc089.mcc510.pub.3gppnetwork.org
+# Smartfren (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc009.mcc510.pub.3gppnetwork.org
+# Telkomsel (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc510.pub.3gppnetwork.org
+
+# ============================================================
+# 🇰🇭 KH - Cambodia Wi-Fi Calling Rules (4)
+# ============================================================
+
+# Cellcard (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc456.pub.3gppnetwork.org
+# Metfone (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc008.mcc456.pub.3gppnetwork.org
+# Smart (1 rule)
+DOMAIN-SUFFIX,epdg01.epc.mnc006.mcc456.pub.3gppnetwork.org
+# Smart Axiata (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc006.mcc456.pub.3gppnetwork.org
 
 # ============================================================
 # 🇰🇿 KZ - Kazakhstan Wi-Fi Calling Rules (4)
@@ -538,17 +725,16 @@ DOMAIN-SUFFIX,epdg.epc.mnc001.mcc242.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc242.pub.3gppnetwork.org
 
 # ============================================================
-# 🇵🇰 PK - Pakistan Wi-Fi Calling Rules (4)
+# 🇳🇿 NZ - New Zealand Wi-Fi Calling Rules (4)
 # ============================================================
 
-# Jazz (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc410.3gppnetwork.org
-# Telenor (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc006.mcc410.3gppnetwork.org
-# Ufone (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc003.mcc410.3gppnetwork.org
-# Zong (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc004.mcc410.3gppnetwork.org
+# Spark (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc005.mcc530.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc005.mcc530.pub.3gppnetwork.spark.co.nz
+# 2Degrees (1 rule)
+DOMAIN-SUFFIX,epdg.ims.2degrees.net.nz
+# Vodafone (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc530.pub.3gppnetwork.org
 
 # ============================================================
 # 🇵🇱 PL - Poland Wi-Fi Calling Rules (4)
@@ -562,6 +748,19 @@ DOMAIN-SUFFIX,epdg.epc.mnc006.mcc260.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc260.pub.3gppnetwork.org
 # T-Mobile (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc260.pub.3gppnetwork.org
+
+# ============================================================
+# 🇵🇹 PT - Portugal Wi-Fi Calling Rules (4)
+# ============================================================
+
+# DIGI (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc268.pub.3gppnetwork.org
+# MEO (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc006.mcc268.pub.3gppnetwork.org
+# Nos (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc268.pub.3gppnetwork.org
+# Vodafone (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc268.pub.3gppnetwork.org
 
 # ============================================================
 # 🇷🇴 RO - Romania Wi-Fi Calling Rules (4)
@@ -590,19 +789,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc005.mcc525.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc010.mcc525.pub.3gppnetwork.org
 
 # ============================================================
-# 🇸🇮 SI - Slovenia Wi-Fi Calling Rules (4)
-# ============================================================
-
-# A1 (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc040.mcc293.pub.3gppnetwork.org
-# T2 (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc064.mcc293.pub.3gppnetwork.org
-# Telekom (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc041.mcc293.pub.3gppnetwork.org
-# Telemach (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc637.pub.3gppnetwork.org
-
-# ============================================================
 # 🇸🇰 SK - Slovakia Wi-Fi Calling Rules (4)
 # ============================================================
 
@@ -629,6 +815,19 @@ DOMAIN-SUFFIX,epdg.epc.mnc001.mcc466.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc097.mcc466.pub.3gppnetwork.org
 
 # ============================================================
+# 🇹🇿 TZ - Tanzania, United Republic of Wi-Fi Calling Rules (4)
+# ============================================================
+
+# Airtel (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc005.mcc640.pub.3gppnetwork.org
+# Tigo (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc640.pub.3gppnetwork.org
+# Vodacom (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc004.mcc640.pub.3gppnetwork.org
+# Zantel (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc640.pub.3gppnetwork.org
+
+# ============================================================
 # 🇺🇿 UZ - Uzbekistan Wi-Fi Calling Rules (4)
 # ============================================================
 
@@ -640,19 +839,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc007.mcc434.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc005.mcc434.pub.3gppnetwork.org
 # Uztelecom (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc008.mcc434.pub.3gppnetwork.org
-
-# ============================================================
-# 🇻🇳 VN - Viet Nam Wi-Fi Calling Rules (4)
-# ============================================================
-
-# Mobifone (1 rule)
-DOMAIN-SUFFIX,vowifi.mobifone.vn
-# Vietnamobile (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc005.mcc425.pub.3gppnetwork.org
-# Viettel (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc004.mcc452.pub.3gppnetwork.org
-# Vinaphone (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc002.mcc452.pub.3gppnetwork.org
 
 # ============================================================
 # 🇦🇪 AE - United Arab Emirates Wi-Fi Calling Rules (3)
@@ -675,6 +861,17 @@ DOMAIN-SUFFIX,epdg.epc.mnc005.mcc283.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc283.pub.3gppnetwork.org
 # Ucom (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc010.mcc283.pub.3gppnetwork.org
+
+# ============================================================
+# 🇦🇿 AZ - Azerbaijan Wi-Fi Calling Rules (3)
+# ============================================================
+
+# Azercell (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc400.pub.3gppnetwork.org
+# Bakcell (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc400.pub.3gppnetwork.org
+# Nar (Azerfon) (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc004.mcc400.pub.3gppnetwork.org
 
 # ============================================================
 # 🇧🇭 BH - Bahrain Wi-Fi Calling Rules (3)
@@ -721,6 +918,17 @@ DOMAIN-SUFFIX,epdg.epc.mnc002.mcc230.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc003.mcc230.pub.3gppnetwork.org
 
 # ============================================================
+# 🇪🇨 EC - Ecuador Wi-Fi Calling Rules (3)
+# ============================================================
+
+# Claro (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc740.pub.3gppnetwork.org
+# CNT (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc740.pub.3gppnetwork.org
+# Movistar (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc000.mcc740.pub.3gppnetwork.org
+
+# ============================================================
 # 🇪🇪 EE - Estonia Wi-Fi Calling Rules (3)
 # ============================================================
 
@@ -765,6 +973,17 @@ DOMAIN-SUFFIX,epdg.epc.mnc001.mcc219.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc219.pub.3gppnetwork.org
 
 # ============================================================
+# 🇮🇶 IQ - Iraq Wi-Fi Calling Rules (3)
+# ============================================================
+
+# Asiacell (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc005.mcc418.pub.3gppnetwork.org
+# Fastlink (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc066.mcc418.pub.3gppnetwork.org
+# Zain (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc020.mcc418.pub.3gppnetwork.org
+
+# ============================================================
 # 🇮🇸 IS - Iceland Wi-Fi Calling Rules (3)
 # ============================================================
 
@@ -774,6 +993,17 @@ DOMAIN-SUFFIX,epdg.epc.mnc011.mcc274.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc274.pub.3gppnetwork.org
 # Vodafone (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc274.pub.3gppnetwork.org
+
+# ============================================================
+# 🇯🇴 JO - Jordan Wi-Fi Calling Rules (3)
+# ============================================================
+
+# Orange (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc077.mcc416.pub.3gppnetwork.org
+# Umniah (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc416.pub.3gppnetwork.org
+# Zain (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc416.pub.3gppnetwork.org
 
 # ============================================================
 # 🇰🇪 KE - Kenya Wi-Fi Calling Rules (3)
@@ -787,17 +1017,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc011.mcc639.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc639.pub.3gppnetwork.org
 
 # ============================================================
-# 🇰🇭 KH - Cambodia Wi-Fi Calling Rules (3)
-# ============================================================
-
-# Cellcard (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc456.pub.3gppnetwork.org
-# Metfone (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc008.mcc456.pub.3gppnetwork.org
-# Smart (1 rule)
-DOMAIN-SUFFIX,epdg01.epc.mnc006.mcc456.pub.3gppnetwork.org
-
-# ============================================================
 # 🇰🇼 KW - Kuwait Wi-Fi Calling Rules (3)
 # ============================================================
 
@@ -807,6 +1026,17 @@ DOMAIN-SUFFIX,epdg.epc.mnc003.mcc419.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc004.mcc419.pub.3gppnetwork.org
 # Zain (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc419.pub.3gppnetwork.org
+
+# ============================================================
+# 🇱🇰 LK - Sri Lanka Wi-Fi Calling Rules (3)
+# ============================================================
+
+# Airtel (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc005.mcc413.pub.3gppnetwork.org
+# Dialog (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc413.pub.3gppnetwork.org
+# Mobitel (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc413.pub.3gppnetwork.org
 
 # ============================================================
 # 🇱🇺 LU - Luxembourg Wi-Fi Calling Rules (3)
@@ -831,15 +1061,25 @@ DOMAIN-SUFFIX,epdg.epc.mnc001.mcc247.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc247.pub.3gppnetwork.org
 
 # ============================================================
-# 🇳🇿 NZ - New Zealand Wi-Fi Calling Rules (3)
+# 🇱🇾 LY - Libya Wi-Fi Calling Rules (3)
 # ============================================================
 
-# 2Degrees (1 rule)
-DOMAIN-SUFFIX,epdg.ims.2degrees.net.nz
-# Spark (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc005.mcc530.pub.3gppnetwork.spark.co.nz
-# Vodafone (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc530.pub.3gppnetwork.org
+# Almadar (2 rules)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc606.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc606.pub.3gppnetwork.org
+# Libyanamobile (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc000.mcc606.pub.3gppnetwork.org
+
+# ============================================================
+# 🇲🇹 MT - Malta Wi-Fi Calling Rules (3)
+# ============================================================
+
+# Epic (Vodafone) (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc278.pub.3gppnetwork.org
+# GO (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc021.mcc278.pub.3gppnetwork.org
+# Melita (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc077.mcc278.pub.3gppnetwork.org
 
 # ============================================================
 # 🇵🇦 PA - Panama Wi-Fi Calling Rules (3)
@@ -885,17 +1125,6 @@ DOMAIN-SUFFIX,epdg.ims.mnc110.mcc330.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc790.mcc313.pub.3gppnetwork.org
 
 # ============================================================
-# 🇵🇹 PT - Portugal Wi-Fi Calling Rules (3)
-# ============================================================
-
-# DIGI (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc002.mcc268.pub.3gppnetwork.org
-# MEO (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc006.mcc268.pub.3gppnetwork.org
-# Nos (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc003.mcc268.pub.3gppnetwork.org
-
-# ============================================================
 # 🇶🇦 QA - Qatar Wi-Fi Calling Rules (3)
 # ============================================================
 
@@ -929,17 +1158,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc001.mcc286.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc286.pub.3gppnetwork.org
 
 # ============================================================
-# 🇹🇿 TZ - Tanzania, United Republic of Wi-Fi Calling Rules (3)
-# ============================================================
-
-# Airtel (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc005.mcc640.pub.3gppnetwork.org
-# Tigo (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc002.mcc640.pub.3gppnetwork.org
-# Zantel (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc003.mcc640.pub.3gppnetwork.org
-
-# ============================================================
 # 🇺🇦 UA - Ukraine Wi-Fi Calling Rules (3)
 # ============================================================
 
@@ -951,6 +1169,17 @@ DOMAIN-SUFFIX,epdg.epc.mnc006.mcc255.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc255.pub.3gppnetwork.org
 
 # ============================================================
+# 🇺🇾 UY - Uruguay Wi-Fi Calling Rules (3)
+# ============================================================
+
+# Antel (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc748.pub.3gppnetwork.org
+# Claro (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc748.pub.3gppnetwork.org
+# Movistar (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc007.mcc748.pub.3gppnetwork.org
+
+# ============================================================
 # 🇦🇬 AG - Antigua and Barbuda Wi-Fi Calling Rules (2)
 # ============================================================
 
@@ -958,15 +1187,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc001.mcc255.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc003.mcc344.pub.3gppnetwork.org
 # Flow (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc920.mcc344.pub.3gppnetwork.org
-
-# ============================================================
-# 🇦🇿 AZ - Azerbaijan Wi-Fi Calling Rules (2)
-# ============================================================
-
-# Azercell (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc400.pub.3gppnetwork.org
-# Bakcell (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc002.mcc400.pub.3gppnetwork.org
 
 # ============================================================
 # 🇧🇩 BD - Bangladesh Wi-Fi Calling Rules (2)
@@ -1014,31 +1234,22 @@ DOMAIN-SUFFIX,epdg.epc.mnc002.mcc370.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc370.pub.3gppnetwork.org
 
 # ============================================================
-# 🇪🇨 EC - Ecuador Wi-Fi Calling Rules (2)
+# 🇬🇹 GT - Guatemala Wi-Fi Calling Rules (2)
 # ============================================================
 
-# CNT (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc002.mcc740.pub.3gppnetwork.org
 # Claro (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc740.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.ims.mnc001.mcc704.pub.3gppnetwork.org
+# Tigo (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc704.pub.3gppnetwork.org
 
 # ============================================================
-# 🇮🇩 ID - Indonesia Wi-Fi Calling Rules (2)
+# 🇬🇾 GY - Guyana Wi-Fi Calling Rules (2)
 # ============================================================
 
-# Smartfren (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc009.mcc510.pub.3gppnetwork.org
-# Telkomsel (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc010.mcc510.pub.3gppnetwork.org
-
-# ============================================================
-# 🇮🇶 IQ - Iraq Wi-Fi Calling Rules (2)
-# ============================================================
-
-# Asiacell (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc005.mcc418.pub.3gppnetwork.org
-# Fastlink (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc066.mcc418.pub.3gppnetwork.org
+# ENet (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc040.mcc738.pub.3gppnetwork.org
+# ENetworks (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc000.mcc738.pub.3gppnetwork.org
 
 # ============================================================
 # 🇮🇷 IR - Iran, Islamic Republic of Wi-Fi Calling Rules (2)
@@ -1057,15 +1268,6 @@ DOMAIN-SUFFIX,vowifi.mtnirancell.ir
 DOMAIN-SUFFIX,epdg.epc.mnc180.mcc338.pub.3gppnetwork.org
 # Digicel (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc050.mcc338.pub.3gppnetwork.org
-
-# ============================================================
-# 🇯🇴 JO - Jordan Wi-Fi Calling Rules (2)
-# ============================================================
-
-# Umniah (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc003.mcc416.pub.3gppnetwork.org
-# Zain (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc416.pub.3gppnetwork.org
 
 # ============================================================
 # 🇯🇵 JP - Japan Wi-Fi Calling Rules (2)
@@ -1095,24 +1297,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc002.mcc295.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc005.mcc295.pub.3gppnetwork.org
 
 # ============================================================
-# 🇱🇰 LK - Sri Lanka Wi-Fi Calling Rules (2)
-# ============================================================
-
-# Dialog (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc002.mcc413.pub.3gppnetwork.org
-# Mobitel (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc413.pub.3gppnetwork.org
-
-# ============================================================
-# 🇱🇾 LY - Libya Wi-Fi Calling Rules (2)
-# ============================================================
-
-# Almadar (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc001.mcc606.3gppnetwork.org
-# Libyanamobile (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc000.mcc606.pub.3gppnetwork.org
-
-# ============================================================
 # 🇲🇦 MA - Morocco Wi-Fi Calling Rules (2)
 # ============================================================
 
@@ -1122,6 +1306,15 @@ DOMAIN-SUFFIX,epdg.iam.ma
 DOMAIN-SUFFIX,epdg.epc.mnc000.mcc604.pub.3gppnetwork.org
 
 # ============================================================
+# 🇲🇨 MC - Monaco Wi-Fi Calling Rules (2)
+# ============================================================
+
+# Monaco Telecom (1 rule)
+DOMAIN-SUFFIX,epdg.monaco-telecom.mc
+# Telecom (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc212.pub.3gppnetwork.org
+
+# ============================================================
 # 🇲🇳 MN - Mongolia Wi-Fi Calling Rules (2)
 # ============================================================
 
@@ -1129,15 +1322,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc000.mcc604.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc099.mcc428.pub.3gppnetwork.org
 # Ondo (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc033.mcc428.pub.3gppnetwork.org
-
-# ============================================================
-# 🇲🇹 MT - Malta Wi-Fi Calling Rules (2)
-# ============================================================
-
-# GO (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc021.mcc278.pub.3gppnetwork.org
-# Melita (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc077.mcc278.pub.3gppnetwork.org
 
 # ============================================================
 # 🇲🇻 MV - Maldives Wi-Fi Calling Rules (2)
@@ -1176,13 +1360,22 @@ DOMAIN-SUFFIX,epdg.epc.mnc001.mcc429.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc429.pub.3gppnetwork.org
 
 # ============================================================
-# 🇺🇾 UY - Uruguay Wi-Fi Calling Rules (2)
+# 🇷🇪 RE - Reunion / Mayotte Wi-Fi Calling Rules (2)
 # ============================================================
 
-# Claro (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc010.mcc748.pub.3gppnetwork.org
-# Movistar (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc007.mcc748.pub.3gppnetwork.org
+# Free Mayotte (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc647.pub.3gppnetwork.org
+# Free Reunion (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc647.pub.3gppnetwork.org
+
+# ============================================================
+# 🌐 XX - Global / Multi-Country (MVNO & Roaming) Wi-Fi Calling Rules (2)
+# ============================================================
+
+# 1GLOBAL / Truphone (1 rule)
+DOMAIN-SUFFIX,epdg.eps.truphone.net
+# MTX Connect (Global) (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc039.mcc901.pub.3gppnetwork.org
 
 # ============================================================
 # 🇿🇲 ZM - Zambia Wi-Fi Calling Rules (2)
@@ -1192,6 +1385,13 @@ DOMAIN-SUFFIX,epdg.epc.mnc007.mcc748.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc645.pub.3gppnetwork.org
 # MTN (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc645.pub.3gppnetwork.org
+
+# ============================================================
+# 🇦🇩 AD - Andorra Wi-Fi Calling Rules (1)
+# ============================================================
+
+# Andorra Telecom (Mobiland) (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc213.pub.3gppnetwork.org
 
 # ============================================================
 # 🇦🇫 AF - Afghanistan Wi-Fi Calling Rules (1)
@@ -1213,6 +1413,13 @@ DOMAIN-SUFFIX,epdg.epc.mnc840.mcc365.pub.3gppnetwork.org
 
 # Vodafone (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc276.pub.3gppnetwork.org
+
+# ============================================================
+# 🇦🇸 AS - American Samoa Wi-Fi Calling Rules (1)
+# ============================================================
+
+# Bluesky (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc110.mcc544.pub.3gppnetwork.org
 
 # ============================================================
 # 🇧🇧 BB - Barbados Wi-Fi Calling Rules (1)
@@ -1243,6 +1450,13 @@ DOMAIN-SUFFIX,epdg.epc.mnc007.mcc350.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc039.mcc364.pub.3gppnetwork.org
 
 # ============================================================
+# 🇨🇰 CK - Cook Islands Wi-Fi Calling Rules (1)
+# ============================================================
+
+# Vodafone Cook Islands (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc548.pub.3gppnetwork.org
+
+# ============================================================
 # 🇨🇳 CN - China Wi-Fi Calling Rules (1)
 # ============================================================
 
@@ -1269,20 +1483,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc110.mcc352.pub.3gppnetwork.org
 
 # MTN (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc620.pub.3gppnetwork.org
-
-# ============================================================
-# 🇬🇹 GT - Guatemala Wi-Fi Calling Rules (1)
-# ============================================================
-
-# Claro (1 rule)
-DOMAIN-SUFFIX,epdg.ims.mnc001.mcc704.pub.3gppnetwork.org
-
-# ============================================================
-# 🇬🇾 GY - Guyana Wi-Fi Calling Rules (1)
-# ============================================================
-
-# ENetworks (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc000.mcc738.pub.3gppnetwork.org
 
 # ============================================================
 # 🇭🇳 HN - Honduras Wi-Fi Calling Rules (1)
@@ -1320,13 +1520,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc110.mcc358.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc651.pub.3gppnetwork.org
 
 # ============================================================
-# 🇲🇨 MC - Monaco Wi-Fi Calling Rules (1)
-# ============================================================
-
-# Telecom (1 rule)
-DOMAIN-SUFFIX,epdg.epc.mnc010.mcc212.pub.3gppnetwork.org
-
-# ============================================================
 # 🇲🇪 ME - Montenegro Wi-Fi Calling Rules (1)
 # ============================================================
 
@@ -1346,6 +1539,13 @@ DOMAIN-SUFFIX,epdg.epc.mnc003.mcc294.pub.3gppnetwork.org
 
 # 3 (1 rule)
 DOMAIN-SUFFIX,wlan.three.com.mo
+
+# ============================================================
+# 🇲🇸 MS - Montserrat Wi-Fi Calling Rules (1)
+# ============================================================
+
+# Flow (C&W) (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc860.mcc354.pub.3gppnetwork.org
 
 # ============================================================
 # 🇲🇼 MW - Malawi Wi-Fi Calling Rules (1)
@@ -1374,6 +1574,13 @@ DOMAIN-SUFFIX,epdg.ims.mnc021.mcc710.pub.3gppnetwork.org
 
 # Omantel (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc422.pub.3gppnetwork.org
+
+# ============================================================
+# 🇵🇫 PF - French Polynesia Wi-Fi Calling Rules (1)
+# ============================================================
+
+# Ora (Vini) (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc005.mcc547.pub.3gppnetwork.org
 
 # ============================================================
 # 🇵🇾 PY - Paraguay Wi-Fi Calling Rules (1)
