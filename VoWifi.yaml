@@ -1,5 +1,5 @@
 # VoWiFi / Wi-Fi Calling Rules by Country
-# Total: 517 verified rules across 140 countries/regions.
+# Total: 518 verified rules across 140 countries/regions (incl. 3GPP catch-all).
 # Merged, live-DNS-verified (public IPv4/IPv6), and case-insensitively deduplicated.
 # Sources: Original VoWifi.yaml + Apple Carrier Bundles (Simer 1.2.6) + 3GPP ePDG live verification.
 
@@ -1658,3 +1658,11 @@ DOMAIN-SUFFIX,epdg.epc.mnc170.mcc348.pub.3gppnetwork.org
 
 # Econet (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc004.mcc648.pub.3gppnetwork.org
+
+# ============================================================
+# 🌐 3GPP Global Fallback Catch-All (1)
+# ============================================================
+
+# Standard 3GPP Public Network Fallback (1 rule)
+# Note: Place local SIM MCC rules (e.g. mcc460/mcc502) as DIRECT above this ruleset if needed.
+DOMAIN-SUFFIX,pub.3gppnetwork.org
