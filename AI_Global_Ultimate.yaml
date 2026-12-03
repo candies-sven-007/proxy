@@ -16206,3 +16206,31 @@ payload:
   - PROCESS-NAME,ai.mistral.chat  # Android Le Chat (now "Vibe by Mistral", same package)
   - PROCESS-NAME,com.heygen.app  # Android HeyGen
   - PROCESS-NAME,bg.remove.android  # Android remove.bg (Kaleido AI)
+  # --- 2026-12-03 08:58 +08 ---
+  - DOMAIN-SUFFIX,fal.ai
+  - DOMAIN-SUFFIX,cerebras.ai
+  - DOMAIN-SUFFIX,genspark.ai
+  - DOMAIN-SUFFIX,fellou.ai
+  - DOMAIN-SUFFIX,luma.ai
+  - DOMAIN-SUFFIX,hedra.com
+  - DOMAIN-SUFFIX,kaiber.ai
+  - DOMAIN-SUFFIX,genmo.ai
+  - DOMAIN-SUFFIX,moonvalley.ai
+  - DOMAIN-SUFFIX,blackforestlabs.ai
+  - DOMAIN-SUFFIX,playgroundai.com
+  - DOMAIN-SUFFIX,artbreeder.com
+  - DOMAIN-SUFFIX,opencode.ai
+  - DOMAIN-SUFFIX,devin.ai
+  - DOMAIN-SUFFIX,cognition.ai
+  - DOMAIN-SUFFIX,aider.chat
+  - DOMAIN-SUFFIX,continue.dev
+  - DOMAIN-SUFFIX,supermaven.com
+  - DOMAIN-SUFFIX,jetbrains.ai
+  - DOMAIN-SUFFIX,ampcode.com
+  - DOMAIN-SUFFIX,kilocode.ai
+  - DOMAIN-SUFFIX,cline.bot
+  - DOMAIN-SUFFIX,roocode.com
+  - DOMAIN-SUFFIX,augmentcode.com
+  - DOMAIN-SUFFIX,openhands.dev
+  - DOMAIN-SUFFIX,qodo.ai
+  - DOMAIN-SUFFIX,mage.space

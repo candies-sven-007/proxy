@@ -1104,3 +1104,12 @@ payload:
   - PROCESS-NAME,pro.opus.clip
   - PROCESS-NAME,ai.vizard.ios
   - PROCESS-NAME,ai.vizard.android
+  # --- 2026-12-03 08:58 +08 ---
+  - DOMAIN-SUFFIX,runway.com
+  - DOMAIN-SUFFIX,kimi.ai
+  - DOMAIN-SUFFIX,platform.kimi.ai
+  - DOMAIN,manus.ai
+  - DOMAIN-SUFFIX,hailuo.ai
+  - DOMAIN-SUFFIX,flux1.ai
+  - DOMAIN-SUFFIX,magiai.app
+  - PROCESS-NAME,com.moonshot.kimichat

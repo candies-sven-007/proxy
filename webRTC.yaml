@@ -162,3 +162,9 @@ payload:
   - DOMAIN,stun3.3cx.com
   - DOMAIN,stun4.3cx.com
   - DOMAIN,stun-eu.3cx.com
+  # --- 2026-12-03 08:58 +08 ---
+  - DOMAIN,stun.plivo.com
+  - DOMAIN,stun-fb.plivo.com
+  - DOMAIN,stun.telnyx.com
+  - DOMAIN,turn.telnyx.com
+  - DOMAIN,turn2.telnyx.com

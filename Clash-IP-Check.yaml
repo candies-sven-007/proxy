@@ -166,3 +166,18 @@ payload:
   - DOMAIN,whatismyip.net
   - DOMAIN,test-ipv6.com
   - DOMAIN,ipv6-test.com
+  # --- 2026-12-03 08:58 +08 ---
+  - DOMAIN,ipcheck.ing
+  - DOMAIN,checkip.org
+  - DOMAIN,ip6.me
+  - DOMAIN,ip4.me
+  - DOMAIN,ip6only.me
+  - DOMAIN,ip4only.me
+  - DOMAIN,whatismyv6.com
+  - DOMAIN,checknextip.com
+  - DOMAIN,ip-finder.com
+  - DOMAIN,whatismyip.io
+  - DOMAIN,ip99.com
+  - DOMAIN,1lookup.io
+  - DOMAIN,rankmyip.com
+  - DOMAIN,toolipedia.app
