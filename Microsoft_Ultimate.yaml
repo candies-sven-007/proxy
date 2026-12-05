@@ -1287,3 +1287,7 @@ payload:
   - PROCESS-NAME,com.microsoft.azure
   - PROCESS-NAME,com.ms.office365admin
   - PROCESS-NAME,com.microsoft.o365shdmobileapp
+  # --- 2026-12-05 08:56 +08 ---
+  - DOMAIN-SUFFIX,havok.com
+  - DOMAIN-SUFFIX,simplygon.com
+  - DOMAIN,azureplayfab.com

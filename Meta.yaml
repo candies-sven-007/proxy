@@ -452,3 +452,19 @@ payload:
   - PROCESS-NAME,com.facebook.stellaapp
   - PROCESS-NAME,com.facebook.hatch
   - PROCESS-NAME,com.facebook.PageAdminApp
+  # --- 2026-12-05 08:56 +08 ---
+  - DOMAIN-SUFFIX,reactnative.dev
+  - DOMAIN-SUFFIX,docusaurus.io
+  - DOMAIN-SUFFIX,lexical.dev
+  - DOMAIN-SUFFIX,relay.dev
+  - DOMAIN-SUFFIX,stylexjs.com
+  - DOMAIN-SUFFIX,velox-lib.io
+  - DOMAIN-SUFFIX,sapling-scm.com
+  - DOMAIN-SUFFIX,pyre-check.org
+  - DOMAIN-SUFFIX,fbflipper.com
+  - DOMAIN-SUFFIX,hermesengine.dev
+  - DOMAIN-SUFFIX,logdevice.io
+  - PROCESS-NAME,com.facebook.pages.app
+  - PROCESS-NAME,com.facebook.adsmanager
+  - PROCESS-NAME,com.instagram.basel
+  - PROCESS-NAME,com.burbn.basel

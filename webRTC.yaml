@@ -168,3 +168,7 @@ payload:
   - DOMAIN,stun.telnyx.com
   - DOMAIN,turn.telnyx.com
   - DOMAIN,turn2.telnyx.com
+  # --- 2026-12-05 08:56 +08 ---
+  - DOMAIN,turn.daily.co
+  - DOMAIN,call.element.io
+  - DOMAIN-SUFFIX,metered.ca

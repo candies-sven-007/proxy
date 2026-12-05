@@ -1113,3 +1113,18 @@ payload:
   - DOMAIN-SUFFIX,flux1.ai
   - DOMAIN-SUFFIX,magiai.app
   - PROCESS-NAME,com.moonshot.kimichat
+  # --- 2026-12-05 08:56 +08 ---
+  - DOMAIN-SUFFIX,haiper.ai
+  - DOMAIN-SUFFIX,ltx.io
+  - DOMAIN-SUFFIX,ltx.studio
+  - DOMAIN-SUFFIX,loudly.com
+  - DOMAIN-SUFFIX,charm.sh
+  - DOMAIN-SUFFIX,charm.land
+  - DOMAIN-SUFFIX,pearai.com
+  - DOMAIN-SUFFIX,deepset.ai
+  - DOMAIN-SUFFIX,honeyhive.ai
+  - DOMAIN-SUFFIX,liner.com
+  - DOMAIN,aistudio.baidu.com
+  - PROCESS-NAME,ai.sanjuniper.hyper
+  - PROCESS-NAME,crush
+  - PROCESS-NAME,crush.exe
