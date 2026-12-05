@@ -1,0 +1,9 @@
+# Apple Privacy & Geo Country Code / Mail Privacy Protection Ruleset (behavior: classical)
+# Route to Apple / proxy group before cn_domain so macOS & iOS do not fall back to China mode.
+payload:
+  - DOMAIN,gspe1-ssl.ls.apple.com
+  - DOMAIN-SUFFIX,ls.apple.com
+  - DOMAIN-SUFFIX,mask.icloud.com
+  - DOMAIN-SUFFIX,mask-h2.icloud.com
+  - DOMAIN-SUFFIX,mask-api.icloud.com
+  - DOMAIN-SUFFIX,mask.apple-dns.net

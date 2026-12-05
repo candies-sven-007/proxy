@@ -1,0 +1,27 @@
+# Anti-Leak Reject Ruleset (Mihomo / FlClash, behavior: classical)
+# Blocks public IPv6 leak, external DoT/DoQ (853), WebRTC STUN/TURN ports, and Apple/Linux Wi-Fi BSSID location reporting.
+payload:
+  # Public IPv6 trap (requires private_ip DIRECT above)
+  - IP-CIDR6,::/0,no-resolve
+
+  # External DoT / DoQ (prevents systemd-resolved / OS DNS bypassing port 53 hijack)
+  - DST-PORT,853
+
+  # WebRTC STUN / TURN ports
+  - DST-PORT,3478
+  - DST-PORT,5349
+  - DST-PORT,19302
+
+  # Apple Wi-Fi BSSID / Cell positioning & CN Maps location reporting
+  - DOMAIN,gs-loc.apple.com
+  - DOMAIN,gs-loc-cn.apple.com
+  - DOMAIN,iphone-ld.apple.com
+  - DOMAIN-REGEX,^cl[0-9]+\.apple\.com$
+  - DOMAIN-SUFFIX,gsp10-ssl-cn.ls.apple.com
+  - DOMAIN-SUFFIX,gsp-ssl-cn.ls.apple.com
+
+  # Linux GeoClue / Distro GeoIP positioning
+  - DOMAIN,location.services.mozilla.com
+  - DOMAIN,api.beacondb.net
+  - DOMAIN,geoip.ubuntu.com
+  - DOMAIN,geoip.fedoraproject.org
