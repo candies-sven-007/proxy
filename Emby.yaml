@@ -21,3 +21,5 @@ payload:
   - PROCESS-NAME,EmbyClientWinUI.exe  # Windows + 新 Emby App（商店版，执行别名 EmbyClientWinUI；官方称其取代已停产的 Emby Theater Desktop）
   - PROCESS-NAME,EmbyServer  # macOS + Emby Server（EmbyServer.app 内可执行名）
   - PROCESS-NAME,emby-server  # Linux + Emby Server 启动器/服务名（emby-server.service 的 ExecStart=/opt/emby-server/bin/emby-server；真正跑流量的是上面的 EmbyServer，这条是次选）
+  # --- 2026-12-07 08:56 +08 ---
+  - PROCESS-NAME,Emby

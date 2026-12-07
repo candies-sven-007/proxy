@@ -468,3 +468,12 @@ payload:
   - PROCESS-NAME,com.facebook.adsmanager
   - PROCESS-NAME,com.instagram.basel
   - PROCESS-NAME,com.burbn.basel
+  # --- 2026-12-07 08:56 +08 ---
+  - DOMAIN-SUFFIX,segment-anything.com
+  - DOMAIN-SUFFIX,faiss.ai
+  - DOMAIN-SUFFIX,ax.dev
+  - DOMAIN-SUFFIX,botorch.org
+  - DOMAIN-SUFFIX,gpytorch.ai
+  - DOMAIN-SUFFIX,captum.ai
+  - DOMAIN-SUFFIX,watchman.io
+  - DOMAIN-SUFFIX,yogalayout.com

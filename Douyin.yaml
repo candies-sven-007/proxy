@@ -184,3 +184,14 @@ payload:
   - PROCESS-NAME,com.xt.retouch
   - PROCESS-NAME,com.ss.iphone.article.News
   - PROCESS-NAME,com.ss.iphone.article.Video
+  # --- 2026-12-07 08:56 +08 ---
+  - PROCESS-NAME,com.bytedance.ee.lark
+  - PROCESS-NAME,com.larksuite.lark
+  - PROCESS-NAME,com.phoenix.video
+  - PROCESS-NAME,com.ss.iphone.ugc.Live
+  - PROCESS-NAME,com.ss.iphone.article.lite
+  - PROCESS-NAME,com.bytedance.dreamina
+  - PROCESS-NAME,com.light.beauty
+  - PROCESS-NAME,com.xs.fm
+  - PROCESS-NAME,com.fq.music
+  - PROCESS-NAME,com.kylin.readnew

@@ -16246,3 +16246,17 @@ payload:
   - DOMAIN-SUFFIX,honeyhive.ai
   - DOMAIN-SUFFIX,liner.com
   - DOMAIN,aistudio.baidu.com
+  # --- 2026-12-07 08:56 +08 ---
+  - DOMAIN-SUFFIX,firecrawl.dev
+  - DOMAIN-SUFFIX,browserbase.com
+  - DOMAIN-SUFFIX,stagehand.dev
+  - DOMAIN-SUFFIX,crawl4ai.com
+  - DOMAIN-SUFFIX,unstructured.io
+  - DOMAIN-SUFFIX,whylabs.ai
+  - DOMAIN-SUFFIX,getmerlin.in
+  - DOMAIN-SUFFIX,happyscribe.com
+  - DOMAIN-SUFFIX,trint.com
+  - DOMAIN-SUFFIX,swe-agent.com
+  - DOMAIN-SUFFIX,sglang.ai
+  - DOMAIN-SUFFIX,triton-lang.org
+  - DOMAIN,junie.jetbrains.com

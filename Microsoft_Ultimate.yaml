@@ -1291,3 +1291,12 @@ payload:
   - DOMAIN-SUFFIX,havok.com
   - DOMAIN-SUFFIX,simplygon.com
   - DOMAIN,azureplayfab.com
+  # --- 2026-12-07 08:56 +08 ---
+  - DOMAIN-SUFFIX,onnxruntime.ai
+  - DOMAIN-SUFFIX,ag2.ai
+  - DOMAIN-SUFFIX,playwright.dev
+  - DOMAIN-SUFFIX,fast.design
+  - DOMAIN-SUFFIX,rushjs.io
+  - DOMAIN-SUFFIX,rushstack.io
+  - DOMAIN-SUFFIX,api-extractor.com
+  - DOMAIN-SUFFIX,tsdoc.org
