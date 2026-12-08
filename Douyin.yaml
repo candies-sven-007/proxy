@@ -195,3 +195,7 @@ payload:
   - PROCESS-NAME,com.xs.fm
   - PROCESS-NAME,com.fq.music
   - PROCESS-NAME,com.kylin.readnew
+  # --- 2026-12-08 08:56 +08 ---
+  - DOMAIN-SUFFIX,xigua.com
+  - DOMAIN-SUFFIX,oceanengine.com
+  - PROCESS-NAME,JianyingPro.exe

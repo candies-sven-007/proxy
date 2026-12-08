@@ -1146,3 +1146,49 @@ payload:
   - PROCESS-NAME,grok.exe
   - PROCESS-NAME,com.bot.doubao
   - PROCESS-NAME,com.runwayml.mobiletest
+  # --- 2026-12-08 08:56 +08 ---
+  - DOMAIN-SUFFIX,captions.ai
+  - DOMAIN-SUFFIX,andisearch.com
+  - DOMAIN-SUFFIX,tongyi.aliyun.com
+  - DOMAIN-SUFFIX,qianwen.com
+  - DOMAIN-SUFFIX,looka.com
+  - DOMAIN-SUFFIX,brandmark.io
+  - DOMAIN-SUFFIX,namelix.com
+  - DOMAIN-SUFFIX,closerscopy.com
+  - DOMAIN-SUFFIX,marketmuse.com
+  - DOMAIN-SUFFIX,rev.com
+  - DOMAIN-SUFFIX,synthesys.io
+  - DOMAIN-SUFFIX,listnr.tech
+  - DOMAIN-SUFFIX,voicemaker.in
+  - DOMAIN-SUFFIX,uberduck.ai
+  - DOMAIN-SUFFIX,cleanvoice.ai
+  - DOMAIN-SUFFIX,podcastle.ai
+  - DOMAIN-SUFFIX,auphonic.com
+  - DOMAIN-SUFFIX,headliner.app
+  - DOMAIN-SUFFIX,readspeaker.com
+  - DOMAIN-SUFFIX,naturalreaders.com
+  - DOMAIN-SUFFIX,synthflow.ai
+  - DOMAIN-SUFFIX,air.ai
+  - DOMAIN-SUFFIX,rasa.com
+  - DOMAIN-SUFFIX,botpress.com
+  - DOMAIN-SUFFIX,voiceflow.com
+  - DOMAIN-SUFFIX,landbot.io
+  - DOMAIN-SUFFIX,besydr.com
+  - DOMAIN-SUFFIX,flurra.io
+  - DOMAIN-SUFFIX,woven.video
+  - PROCESS-NAME,io.flurra.app
+  - PROCESS-NAME,boomer.Smart-Video
+  - PROCESS-NAME,com.captionsai
+  - PROCESS-NAME,com.rev.revcorder
+  - PROCESS-NAME,com.podcastle.ai
+  - PROCESS-NAME,app.headliner.headliner
+  - PROCESS-NAME,com.naturalsoft.personalweb
+  - PROCESS-NAME,com.aliyun.ios.tongyi
+  - PROCESS-NAME,com.aliyun.tongyi
+  - PROCESS-NAME,com.larus.nova
+  - PROCESS-NAME,PearAI
+  - PROCESS-NAME,PearAI.exe
+  - PROCESS-NAME,trix
+  - PROCESS-NAME,besydr
+  - PROCESS-NAME,Contral.exe
+  - PROCESS-NAME,Woven Video

@@ -16260,3 +16260,34 @@ payload:
   - DOMAIN-SUFFIX,sglang.ai
   - DOMAIN-SUFFIX,triton-lang.org
   - DOMAIN,junie.jetbrains.com
+  # --- 2026-12-08 08:56 +08 ---
+  - DOMAIN-SUFFIX,captions.ai
+  - DOMAIN-SUFFIX,andisearch.com
+  - DOMAIN-SUFFIX,tongyi.aliyun.com
+  - DOMAIN-SUFFIX,qianwen.com
+  - DOMAIN-SUFFIX,looka.com
+  - DOMAIN-SUFFIX,brandmark.io
+  - DOMAIN-SUFFIX,namelix.com
+  - DOMAIN-SUFFIX,closerscopy.com
+  - DOMAIN-SUFFIX,marketmuse.com
+  - DOMAIN-SUFFIX,rev.com
+  - DOMAIN-SUFFIX,synthesys.io
+  - DOMAIN-SUFFIX,listnr.tech
+  - DOMAIN-SUFFIX,voicemaker.in
+  - DOMAIN-SUFFIX,uberduck.ai
+  - DOMAIN-SUFFIX,cleanvoice.ai
+  - DOMAIN-SUFFIX,podcastle.ai
+  - DOMAIN-SUFFIX,auphonic.com
+  - DOMAIN-SUFFIX,headliner.app
+  - DOMAIN-SUFFIX,readspeaker.com
+  - DOMAIN-SUFFIX,naturalreaders.com
+  - DOMAIN-SUFFIX,synthflow.ai
+  - DOMAIN-SUFFIX,air.ai
+  - DOMAIN-SUFFIX,rasa.com
+  - DOMAIN-SUFFIX,botpress.com
+  - DOMAIN-SUFFIX,voiceflow.com
+  - DOMAIN-SUFFIX,landbot.io
+  - DOMAIN-SUFFIX,contral.ai
+  - DOMAIN-SUFFIX,besydr.com
+  - DOMAIN-SUFFIX,flurra.io
+  - DOMAIN-SUFFIX,woven.video

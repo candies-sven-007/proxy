@@ -188,3 +188,5 @@ payload:
   - DOMAIN,ipv6test.google.com
   - DOMAIN,ipv6.whatismyip.com
   - DOMAIN,checkmyipv6.com
+  # --- 2026-12-08 08:56 +08 ---
+  - DOMAIN,checkipv6.com

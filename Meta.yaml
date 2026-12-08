@@ -477,3 +477,7 @@ payload:
   - DOMAIN-SUFFIX,captum.ai
   - DOMAIN-SUFFIX,watchman.io
   - DOMAIN-SUFFIX,yogalayout.com
+  # --- 2026-12-08 08:56 +08 ---
+  - DOMAIN-SUFFIX,react.dev
+  - DOMAIN-SUFFIX,buck2.build
+  - DOMAIN-SUFFIX,fbredex.com
