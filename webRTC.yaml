@@ -179,3 +179,8 @@ payload:
   # --- 2026-12-08 08:56 +08 ---
   - DOMAIN,stun.xten.com
   - DOMAIN,rtc.live.cloudflare.com
+  # --- 2026-12-10 08:57 +08 ---
+  - DOMAIN,turn.100ms.live
+  - DOMAIN,turn.nextcloud.com
+  - DOMAIN,turn.slack.com
+  - DOMAIN,turn.jitsi.net

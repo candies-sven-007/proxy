@@ -190,3 +190,15 @@ payload:
   - DOMAIN,checkmyipv6.com
   # --- 2026-12-08 08:56 +08 ---
   - DOMAIN,checkipv6.com
+  # --- 2026-12-10 08:57 +08 ---
+  - DOMAIN,checkip.net
+  - DOMAIN,ip-check.net
+  - DOMAIN,ip2location.org
+  - DOMAIN,ipaddress.io
+  - DOMAIN,ipapi.org
+  - DOMAIN,ipstack.io
+  - DOMAIN,ifconfig.net
+  - DOMAIN,ifconfig.dev
+  - DOMAIN,myip.org
+  - DOMAIN,whatismyip.org
+  - DOMAIN-SUFFIX,ipinfo.app

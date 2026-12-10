@@ -1192,3 +1192,37 @@ payload:
   - PROCESS-NAME,besydr
   - PROCESS-NAME,Contral.exe
   - PROCESS-NAME,Woven Video
+  # --- 2026-12-10 08:57 +08 ---
+  - DOMAIN-SUFFIX,worldlabs.ai
+  - DOMAIN-SUFFIX,hyper3d.ai
+  - DOMAIN-SUFFIX,nijijourney.com
+  - DOMAIN-SUFFIX,omi.me
+  - DOMAIN-SUFFIX,friend.com
+  - DOMAIN-SUFFIX,bee.computer
+  - DOMAIN-SUFFIX,koboldai.org
+  - DOMAIN-SUFFIX,upscayl.org
+  - DOMAIN-SUFFIX,fadr.com
+  - DOMAIN-SUFFIX,gling.ai
+  - DOMAIN-SUFFIX,rephrase.ai
+  - DOMAIN-SUFFIX,legora.com
+  - DOMAIN-SUFFIX,ambiencehealthcare.com
+  - DOMAIN-SUFFIX,colab.research.google.com
+  - DOMAIN-SUFFIX,pickle.com
+  - DOMAIN-SUFFIX,supernormal.com
+  - DOMAIN-SUFFIX,timebolt.io
+  - DOMAIN-SUFFIX,swebench.com
+  - PROCESS-NAME,com.friend.ios
+  - PROCESS-NAME,com.friend-app-with-wearable.ios12
+  - PROCESS-NAME,com.MyTabAI.Friend
+  - PROCESS-NAME,com.bee.android
+  - PROCESS-NAME,com.mio.next
+  - PROCESS-NAME,com.spellbrush.nijijourney
+  - PROCESS-NAME,com.ambiencehealthcare.ios
+  - PROCESS-NAME,com.timebolt.ios
+  - PROCESS-NAME,Upscayl
+  - PROCESS-NAME,Upscayl.exe
+  - PROCESS-NAME,Gling
+  - PROCESS-NAME,Gling.exe
+  - PROCESS-NAME,TimeBolt
+  - PROCESS-NAME,TimeBolt.exe
+  - PROCESS-NAME,Pickle

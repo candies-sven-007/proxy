@@ -199,3 +199,6 @@ payload:
   - DOMAIN-SUFFIX,xigua.com
   - DOMAIN-SUFFIX,oceanengine.com
   - PROCESS-NAME,JianyingPro.exe
+  # --- 2026-12-10 08:57 +08 ---
+  - DOMAIN-SUFFIX,byteplusglobal.com
+  - PROCESS-NAME,com.light.beautyabroad
