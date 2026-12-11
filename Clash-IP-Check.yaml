@@ -202,3 +202,8 @@ payload:
   - DOMAIN,myip.org
   - DOMAIN,whatismyip.org
   - DOMAIN-SUFFIX,ipinfo.app
+  # --- 2026-12-11 08:56 +08 ---
+  - DOMAIN,iplocation.org
+  - DOMAIN,findmyip.com
+  - DOMAIN,whatismyipaddress.net
+  - DOMAIN,check-host.net

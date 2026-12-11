@@ -184,3 +184,5 @@ payload:
   - DOMAIN,turn.nextcloud.com
   - DOMAIN,turn.slack.com
   - DOMAIN,turn.jitsi.net
+  # --- 2026-12-11 08:56 +08 ---
+  - DOMAIN,turn.gotomeeting.com

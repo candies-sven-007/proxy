@@ -481,3 +481,11 @@ payload:
   - DOMAIN-SUFFIX,react.dev
   - DOMAIN-SUFFIX,buck2.build
   - DOMAIN-SUFFIX,fbredex.com
+  # --- 2026-12-11 08:56 +08 ---
+  - DOMAIN-SUFFIX,graphql.org
+  - DOMAIN-SUFFIX,jestjs.io
+  - DOMAIN-SUFFIX,prettier.io
+  - DOMAIN-SUFFIX,yarnpkg.com
+  - DOMAIN-SUFFIX,osquery.io
+  - DOMAIN-SUFFIX,prestodb.io
+  - DOMAIN-SUFFIX,instagram.net
