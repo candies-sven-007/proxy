@@ -595,25 +595,6 @@ payload:
   - DOMAIN,htrkqz.launches.appsflyersdk.com
   - DOMAIN,t.appsflyer.com
   - DOMAIN,gcdsdk.appsflyer.com
-  - DOMAIN,lemfi-campaign-store-production.firebaseio.com
-  - DOMAIN-SUFFIX,firebaseio.com
-  - DOMAIN,firebaseremoteconfigrealtime.googleapis.com
-  - DOMAIN,firebaselogging-pa.googleapis.com
-  - DOMAIN,crashlyticsreports-pa.googleapis.com
-  - DOMAIN,firebase-settings.crashlytics.com
-  - DOMAIN-SUFFIX,crashlytics.com
-  - DOMAIN,fcm.googleapis.com
-  - DOMAIN,fcmregistrations.googleapis.com
-  - DOMAIN,firebaseinstallations.googleapis.com
-  - DOMAIN,mtalk.google.com
-  - DOMAIN,alt1-mtalk.google.com
-  - DOMAIN,alt2-mtalk.google.com
-  - DOMAIN,alt3-mtalk.google.com
-  - DOMAIN,alt4-mtalk.google.com
-  - DOMAIN,alt5-mtalk.google.com
-  - DOMAIN,alt6-mtalk.google.com
-  - DOMAIN,alt7-mtalk.google.com
-  - DOMAIN,alt8-mtalk.google.com
   - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,ingest.de.sentry.io
   - DOMAIN-SUFFIX,branch.io
@@ -630,7 +611,6 @@ payload:
   - DOMAIN-SUFFIX,assetsconfigcdn.org
   - DOMAIN-SUFFIX,beyondwickedmapping.org
   - DOMAIN-SUFFIX,cloudflare-dns.com
-  - DOMAIN-SUFFIX,cloudflareinsights.com
   - DOMAIN,d1c5a9xrl5sbk8.cloudfront.net
   - DOMAIN-SUFFIX,checkout.com
   - DOMAIN-SUFFIX,cko.io
@@ -1669,7 +1649,6 @@ payload:
   - DOMAIN-SUFFIX,telcell.am
 
   # --- 2026-11-18 finance expansion (Asia-Pacific): +117 rules ---
-  - DOMAIN-SUFFIX,alipay.com
   - DOMAIN-SUFFIX,pay.weixin.qq.com
   - DOMAIN-SUFFIX,unionpay.com
   - DOMAIN-SUFFIX,icbc.com.cn
@@ -18434,7 +18413,6 @@ payload:
   - PROCESS-NAME,com.unimonioman  # Android Unimoni (ex-UAE Exchange
   - PROCESS-NAME,com.unionpay.scomapp  # Android Uni5Pay+, payment wallet (Southern Commercial
   - PROCESS-NAME,com.vostok.BV  # iOS **vstbank.ua**
-  - PROCESS-NAME,com.vostok.bv  # Android **vstbank.ua**
   - PROCESS-NAME,com.whitebit.android  # Android **whitebit.com.tr**
   - PROCESS-NAME,com.whitebit.tr.android  # Android **whitebit.com.tr**
   - PROCESS-NAME,com.xeno.investment  # Android Xeno
@@ -19002,7 +18980,6 @@ payload:
   - PROCESS-NAME,com.flexiti.customers
   - PROCESS-NAME,com.gobank
   - PROCESS-NAME,com.goeasy.goeasyconnect
-  - PROCESS-NAME,com.google.android.apps.nbu.paisa.user
   - PROCESS-NAME,com.ground360.abaybank
   - PROCESS-NAME,com.gtn.iglobal
   - PROCESS-NAME,com.hanscomfcu.hanscomfcu
@@ -21082,7 +21059,6 @@ payload:
   - PROCESS-NAME,com.deblock.deblockapp
   - PROCESS-NAME,com.deblock.deblockapp.production
   - PROCESS-NAME,ee.lhv.lhv
-  - PROCESS-NAME,ee.lhv.LHV
   - PROCESS-NAME,com.lhv.uk
   - PROCESS-NAME,bank.allica.businessbanking
   - PROCESS-NAME,com.neonbanking.app
@@ -21381,10 +21357,8 @@ payload:
   - PROCESS-NAME,jp.co.jcb.my
   - PROCESS-NAME,jp.co.rakuten.pay.shopper
   - PROCESS-NAME,jp.co.rakuten-card.RakutenCard
-  - PROCESS-NAME,com.schwab.mobile
   - PROCESS-NAME,com.bitkeep.wallet
   - PROCESS-NAME,io.muun.apollo
-  - PROCESS-NAME,com.paidy.paidy
   - PROCESS-NAME,jp.co.netstars.sccb.starpay
   - PROCESS-NAME,com.malauzai.DH12001
   - PROCESS-NAME,com.malauzai.DH12001biz
@@ -21535,8 +21509,6 @@ payload:
   - PROCESS-NAME,eg.com.etisalat
   - PROCESS-NAME,com.Shaker-Samy.Flous
   - PROCESS-NAME,com.btc.MOBILEAPPS
-  - PROCESS-NAME,com.moniepoint.personal
-  - PROCESS-NAME,com.moniepoint.business
   - PROCESS-NAME,com.teamapt.customers.moniepoint
   - PROCESS-NAME,com.moniepoint.business1
   - PROCESS-NAME,co.grey.mobile.ios
@@ -21847,7 +21819,6 @@ payload:
   - PROCESS-NAME,com.odola.odola.prod
   - PROCESS-NAME,cc.clara.claracard
   - PROCESS-NAME,cc.clara.clara-card
-  - PROCESS-NAME,com.icb.pibank.app
   - PROCESS-NAME,pe.pichincha.mb
   - PROCESS-NAME,com.ncb.ncbjMobileApp
   - PROCESS-NAME,com.scotiabank.ccau.mobile
@@ -21859,7 +21830,6 @@ payload:
   - PROCESS-NAME,com.caribpay.kanoopos
   - PROCESS-NAME,com.pyx.suncashcustomer
   - PROCESS-NAME,eu.netinfo.netteller.system.sagicor
-  - PROCESS-NAME,com.sigmaprocess.MetroBank
   - PROCESS-NAME,pa.com.cajadeahorros.personal
   - PROCESS-NAME,com.cda.wallet
   - PROCESS-NAME,cng.paylanespp.mybafsolutions
@@ -21898,7 +21868,6 @@ payload:
   - PROCESS-NAME,com.ria.RIAMoneyTransfer
   - PROCESS-NAME,com.ria.moneytransfer
   - PROCESS-NAME,com.uba.vericash
-  - PROCESS-NAME,com.ubanquity.redd.uba
   - PROCESS-NAME,eu.netinfo.CreditLibanais
   - PROCESS-NAME,host.exp.qfb
   - PROCESS-NAME,il.co.meitav.meitavtraderapp

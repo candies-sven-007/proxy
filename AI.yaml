@@ -7,7 +7,6 @@ payload:
   - DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
   - DOMAIN,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN,production-openaicom-storage.azureedge.net
-  - DOMAIN,static.cloudflareinsights.com
   - DOMAIN-SUFFIX,ai.com
   - DOMAIN-SUFFIX,algolia.net
   - DOMAIN-SUFFIX,api.statsig.com
@@ -18,7 +17,6 @@ payload:
   - DOMAIN-SUFFIX,events.statsigapi.net
   - DOMAIN-SUFFIX,featuregates.org
   - DOMAIN-SUFFIX,host.livekit.cloud
-  - DOMAIN-SUFFIX,identrust.com
   - DOMAIN-SUFFIX,intercom.io
   - DOMAIN-SUFFIX,intercomcdn.com
   - DOMAIN-SUFFIX,launchdarkly.com
@@ -29,27 +27,13 @@ payload:
   - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
   - DOMAIN-SUFFIX,openaicom.imgix.net
   - DOMAIN-SUFFIX,segment.io
-  - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-KEYWORD,openai
   # openai ^
   - DOMAIN,api.statsig.com
-  - DOMAIN,copilot.microsoft.com
-  - DOMAIN,sydney.bing.com
   - DOMAIN-SUFFIX,challenges.cloudflare.com
-  - DOMAIN-SUFFIX,edgeservices.bing.com
   - DOMAIN-KEYWORD,openaicom-api
   # Copilot ^
-  - DOMAIN,ai.google.dev
-  - DOMAIN,alkalimakersuite-pa.clients6.google.com
-  - DOMAIN,makersuite.google.com
-  - DOMAIN-SUFFIX,bard.google.com
-  - DOMAIN-SUFFIX,deepmind.com
-  - DOMAIN-SUFFIX,deepmind.google
-  - DOMAIN-SUFFIX,gemini.google.com
-  - DOMAIN-SUFFIX,generativeai.google
-  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-  - DOMAIN-SUFFIX,apis.google.com
   - DOMAIN-KEYWORD,colab
   - DOMAIN-KEYWORD,developerprofiles
   - DOMAIN-KEYWORD,generativelanguage
@@ -100,18 +84,9 @@ payload:
   - DOMAIN-SUFFIX,sora.com
   # OpenAI / Sora 补全 ^
 
-  - DOMAIN,aistudio.google.com
-  - DOMAIN,notebooklm.google
-  - DOMAIN,notebooklm.google.com
-  - DOMAIN,alkalimeta-pa.googleapis.com
-  - DOMAIN,geller-pa.googleapis.com
-  - DOMAIN,cloudaisandbox-pa.googleapis.com
   # Gemini 补全 ^
 
-  - DOMAIN,api.githubcopilot.com
-  - DOMAIN,copilot.github.com
   - DOMAIN,api2.cursor.sh
-  - DOMAIN-SUFFIX,githubcopilot.com
   - DOMAIN-SUFFIX,cursor.sh
   - DOMAIN-SUFFIX,cursor.com
   # Dev AI 补全 ^
@@ -164,9 +139,6 @@ payload:
   # Image AI ^
   
   # ==================== [缺漏 1：微软 Azure OpenAI 与隐蔽设计组件] ====================
-  - DOMAIN,designer.microsoft.com
-  - DOMAIN,copilotstudio.microsoft.com
-  - DOMAIN,openai.azure.com
 
   # ==================== [缺漏 2：全球 AI 翻译、搜索引擎与文案神器] ====================
   - DOMAIN,deepl.com
@@ -270,41 +242,8 @@ payload:
   - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,chatgpt.site
   - DOMAIN-SUFFIX,oaistatsig.com
-  - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,ai.studio
-  - DOMAIN-SUFFIX,notebook.google
-  - DOMAIN-SUFFIX,notebook.google.com
-  - DOMAIN-SUFFIX,labs.google
-  - DOMAIN-SUFFIX,labs.google.com
-  - DOMAIN-SUFFIX,flow.google
-  - DOMAIN-SUFFIX,flow.google.com
-  - DOMAIN-SUFFIX,opal.google
-  - DOMAIN-SUFFIX,opal.google.com
-  - DOMAIN-SUFFIX,jules.google
-  - DOMAIN-SUFFIX,jules.google.com
-  - DOMAIN-SUFFIX,antigravity.google
   - DOMAIN-SUFFIX,antigravity-unleash.goog
-  - DOMAIN-SUFFIX,gemini.gstatic.com
-  - DOMAIN-SUFFIX,aida.googleapis.com
-  - DOMAIN-SUFFIX,aicode.googleapis.com
-  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
-  - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
-  - DOMAIN-SUFFIX,stitch.withgoogle.com
-  - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
-  - DOMAIN,alkalicore-pa.clients6.google.com
-  - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
-  - DOMAIN,geminiweb-pa.clients.google.com
-  - DOMAIN,geminiweb-pa.clients6.google.com
-  - DOMAIN,appsgenaiserver-pa.clients.google.com
-  - DOMAIN,appsgenaiserver-pa.clients6.google.com
-  - DOMAIN,appsgenaiserver-pa.googleapis.com
-  - DOMAIN,cloudaicompanion.googleapis.com
-  - DOMAIN,cloudcode-pa.googleapis.com
-  - DOMAIN,daily-cloudcode-pa.googleapis.com
-  - DOMAIN,notebooklm-pa.googleapis.com
-  - DOMAIN,notebooklm.googleapis.com
-  - DOMAIN,antigravity-pa.googleapis.com
-  - DOMAIN,antigravity.googleapis.com
   - DOMAIN-SUFFIX,anthropic.team
   - DOMAIN-SUFFIX,chatbotclaude.com
   - DOMAIN-SUFFIX,claude.app
@@ -314,15 +253,8 @@ payload:
   - DOMAIN-SUFFIX,claudeacademy.com
   - DOMAIN-SUFFIX,claudepages.dev
   - DOMAIN-SUFFIX,claudestudio.com
-  - DOMAIN-SUFFIX,copilot.com
-  - DOMAIN-SUFFIX,copilot-stg.com
-  - DOMAIN-SUFFIX,copilot.cloud.microsoft
-  - DOMAIN,copilot-proxy.githubusercontent.com
-  - DOMAIN,copilot-workspace.githubnext.com
   - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
   - DOMAIN,copilotprodattachments.blob.core.windows.net
-  - DOMAIN,copilot-telemetry-service.githubusercontent.com
-  - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN-SUFFIX,grokbot.com
   - DOMAIN-SUFFIX,grokipedia.com
   - DOMAIN-SUFFIX,grok.x.com
@@ -503,7 +435,6 @@ payload:
   - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,diabrowser.com
   - DOMAIN-SUFFIX,diabrowser.engineering
-  - DOMAIN-SUFFIX,msxiaobing.com
   - DOMAIN-SUFFIX,msxiaoice.com
 
   # --- 2026-11-20 00:00 +08 ---
@@ -549,7 +480,6 @@ payload:
   - DOMAIN-SUFFIX,dspy.ai
   - DOMAIN-SUFFIX,emergent.sh
   - DOMAIN-SUFFIX,fal.ai
-  - DOMAIN-SUFFIX,firebase.studio
   - DOMAIN-SUFFIX,firefly.adobe.com
   - DOMAIN-SUFFIX,harpa.ai
   - DOMAIN-SUFFIX,helicone.ai
@@ -557,7 +487,6 @@ payload:
   - DOMAIN-SUFFIX,hypotenuse.ai
   - DOMAIN-SUFFIX,idx.dev
   - DOMAIN-SUFFIX,inflection.ai
-  - DOMAIN-SUFFIX,kaggle.com
   - DOMAIN-SUFFIX,kilocode.ai
   - DOMAIN-SUFFIX,kindroid.ai
   - DOMAIN-SUFFIX,langfuse.com
@@ -928,10 +857,6 @@ payload:
   - PROCESS-NAME,com.openai.chat  # iOS ChatGPT bundle ID
   - PROCESS-NAME,ChatGPT.exe  # Windows ChatGPT desktop
   - PROCESS-NAME,com.openai.sora  # Android Sora by OpenAI
-  - PROCESS-NAME,com.microsoft.copilot  # Android Microsoft Copilot
-  - PROCESS-NAME,Copilot.exe  # Windows Copilot app
-  - PROCESS-NAME,com.google.android.apps.bard  # Android Gemini
-  - PROCESS-NAME,com.google.gemini  # iOS Gemini bundle ID
   - PROCESS-NAME,com.anthropic.claude  # Android package AND iOS bundle ID (identical string, one line covers both)
   - PROCESS-NAME,Claude.exe  # Windows Claude Desktop
   - PROCESS-NAME,claude  # macOS/Linux Claude Code CLI executable
@@ -1206,7 +1131,6 @@ payload:
   - DOMAIN-SUFFIX,rephrase.ai
   - DOMAIN-SUFFIX,legora.com
   - DOMAIN-SUFFIX,ambiencehealthcare.com
-  - DOMAIN-SUFFIX,colab.research.google.com
   - DOMAIN-SUFFIX,pickle.com
   - DOMAIN-SUFFIX,supernormal.com
   - DOMAIN-SUFFIX,timebolt.io

@@ -27,6 +27,5 @@ payload:
   - DOMAIN-SUFFIX,quay.io
   - DOMAIN-SUFFIX,pypi.org
   - DOMAIN-SUFFIX,pythonhosted.org
-  - DOMAIN-SUFFIX,npmjs.org
   - DOMAIN-SUFFIX,crates.io
   - DOMAIN-SUFFIX,pkg.go.dev

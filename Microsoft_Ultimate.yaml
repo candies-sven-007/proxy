@@ -29,7 +29,6 @@ payload:
   - DOMAIN,ntp.msn.com
 
   # --- 证书 / OCSP / CRL ---
-  - DOMAIN,apps.identrust.com
   - DOMAIN,oneocsp.microsoft.com
   - DOMAIN,ocsp.msocsp.com
   - DOMAIN,mscrl.microsoft.com
@@ -704,7 +703,6 @@ payload:
   - IP-CIDR,13.104.0.0/14,no-resolve
   - IP-CIDR,20.0.0.0/8,no-resolve             # Azure 公有云大段（AS8075 核心）
   - IP-CIDR,23.96.0.0/13,no-resolve
-  - IP-CIDR,23.103.0.0/16,no-resolve
   - IP-CIDR,40.64.0.0/13,no-resolve
   - IP-CIDR,40.74.0.0/15,no-resolve
   - IP-CIDR,40.76.0.0/14,no-resolve
@@ -715,15 +713,8 @@ payload:
   - IP-CIDR,51.104.0.0/15,no-resolve
   - IP-CIDR,51.136.0.0/14,no-resolve
   - IP-CIDR,52.128.0.0/9,no-resolve
-  - IP-CIDR,52.145.0.0/16,no-resolve
-  - IP-CIDR,52.146.0.0/15,no-resolve
-  - IP-CIDR,52.148.0.0/14,no-resolve
-  - IP-CIDR,52.152.0.0/13,no-resolve
-  - IP-CIDR,52.160.0.0/11,no-resolve
-  - IP-CIDR,52.224.0.0/11,no-resolve
   - IP-CIDR,64.4.0.0/18,no-resolve
   - IP-CIDR,65.52.0.0/14,no-resolve
-  - IP-CIDR,65.55.0.0/16,no-resolve
   - IP-CIDR,104.40.0.0/13,no-resolve
   - IP-CIDR,104.208.0.0/13,no-resolve
   - IP-CIDR,111.221.0.0/16,no-resolve
@@ -737,25 +728,16 @@ payload:
   - IP-CIDR,157.60.0.0/16,no-resolve
   - IP-CIDR,168.61.0.0/16,no-resolve
   - IP-CIDR,168.62.0.0/15,no-resolve
-  - IP-CIDR,168.63.0.0/16,no-resolve           # Azure 内部 Wire Server（虚机必须放行）
   - IP-CIDR,191.232.0.0/14,no-resolve
   - IP-CIDR,204.79.197.0/24,no-resolve          # Bing 搜索独立节点
   - IP-CIDR,207.46.0.0/16,no-resolve
   - IP-CIDR,207.68.128.0/18,no-resolve
   - IP-CIDR,213.199.128.0/18,no-resolve
-  - IP-CIDR,213.199.160.0/19,no-resolve
 
   # --- IPv6 ---
   - IP-CIDR6,2a01:111::/32,no-resolve
   - IP-CIDR6,2603:1000::/24,no-resolve
-  - IP-CIDR6,2603:1010::/35,no-resolve
-  - IP-CIDR6,2603:1020::/35,no-resolve
-  - IP-CIDR6,2603:1030::/35,no-resolve
-  - IP-CIDR6,2603:1040::/35,no-resolve
-  - IP-CIDR6,2603:1050::/35,no-resolve
   - IP-CIDR6,2620:1ec::/36,no-resolve
-  - IP-CIDR6,2620:1ec:4::152/128,no-resolve
-  - IP-CIDR6,2620:1ec:c::10/128,no-resolve
 
   # --- ASN ---
   - IP-ASN,8075,no-resolve                      # Microsoft 主 ASN（覆盖未列出的 MS IP）
@@ -1306,3 +1288,16 @@ payload:
   - DOMAIN-SUFFIX,swiftkey.com
   - PROCESS-NAME,com.touchtype.swiftkey
   - PROCESS-NAME,com.swiftkey.SwiftKeyApp
+  # --- 2026-12-12 09:36 +08 ---
+  - DOMAIN,copilot.microsoft.com
+  - DOMAIN,sydney.bing.com
+  - DOMAIN-SUFFIX,edgeservices.bing.com
+  - DOMAIN,designer.microsoft.com
+  - DOMAIN,copilotstudio.microsoft.com
+  - DOMAIN,openai.azure.com
+  - DOMAIN-SUFFIX,copilot.com
+  - DOMAIN-SUFFIX,copilot-stg.com
+  - DOMAIN-SUFFIX,copilot.cloud.microsoft
+  - DOMAIN-SUFFIX,msxiaobing.com
+  - PROCESS-NAME,com.microsoft.copilot  # Android Microsoft Copilot
+  - PROCESS-NAME,Copilot.exe  # Windows Copilot app
