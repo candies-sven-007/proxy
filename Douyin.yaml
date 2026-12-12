@@ -202,3 +202,9 @@ payload:
   # --- 2026-12-10 08:57 +08 ---
   - DOMAIN-SUFFIX,byteplusglobal.com
   - PROCESS-NAME,com.light.beautyabroad
+  # --- 2026-12-12 08:56 +08 ---
+  - DOMAIN-SUFFIX,picoxr.com
+  - DOMAIN-SUFFIX,dongchedi.com
+  - DOMAIN-SUFFIX,doudian.com
+  - DOMAIN-SUFFIX,juliangyinqing.com
+  - DOMAIN-SUFFIX,xingtu.cn

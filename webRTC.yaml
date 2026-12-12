@@ -186,3 +186,6 @@ payload:
   - DOMAIN,turn.jitsi.net
   # --- 2026-12-11 08:56 +08 ---
   - DOMAIN,turn.gotomeeting.com
+  # --- 2026-12-12 08:56 +08 ---
+  - DOMAIN,turn.signalwire.com
+  - DOMAIN,turn.dyte.io

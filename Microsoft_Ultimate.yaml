@@ -1302,3 +1302,7 @@ payload:
   - DOMAIN-SUFFIX,tsdoc.org
   # --- 2026-12-08 08:56 +08 ---
   - DOMAIN-SUFFIX,zenimaxonline.com
+  # --- 2026-12-12 08:56 +08 ---
+  - DOMAIN-SUFFIX,swiftkey.com
+  - PROCESS-NAME,com.touchtype.swiftkey
+  - PROCESS-NAME,com.swiftkey.SwiftKeyApp

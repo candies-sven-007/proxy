@@ -489,3 +489,11 @@ payload:
   - DOMAIN-SUFFIX,osquery.io
   - DOMAIN-SUFFIX,prestodb.io
   - DOMAIN-SUFFIX,instagram.net
+  # --- 2026-12-12 08:56 +08 ---
+  - DOMAIN-SUFFIX,create-react-app.dev
+  - DOMAIN-SUFFIX,immutable-js.com
+  - DOMAIN-SUFFIX,parl.ai
+  - DOMAIN-SUFFIX,hydra.cc
+  - DOMAIN-SUFFIX,litho.dev
+  - DOMAIN-SUFFIX,texturegroup.org
+  - DOMAIN-SUFFIX,yogalayout.dev
