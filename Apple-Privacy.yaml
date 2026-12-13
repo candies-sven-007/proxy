@@ -7,3 +7,7 @@ payload:
   - DOMAIN-SUFFIX,mask-h2.icloud.com
   - DOMAIN-SUFFIX,mask-api.icloud.com
   - DOMAIN-SUFFIX,mask.apple-dns.net
+  # --- 2026-12-13 08:57 +08 ---
+  - DOMAIN,apple-relay.cloudflare.com
+  - DOMAIN,apple-relay.fastly-edge.com
+  - DOMAIN,cp4.cloudflare.com

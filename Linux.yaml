@@ -29,3 +29,52 @@ payload:
   - DOMAIN-SUFFIX,pythonhosted.org
   - DOMAIN-SUFFIX,crates.io
   - DOMAIN-SUFFIX,pkg.go.dev
+  # --- 2026-12-13 08:57 +08 ---
+  - DOMAIN-SUFFIX,gentoo.org
+  - DOMAIN-SUFFIX,voidlinux.org
+  - DOMAIN-SUFFIX,nixos.org
+  - DOMAIN-SUFFIX,nix.dev
+  - DOMAIN-SUFFIX,rockylinux.org
+  - DOMAIN-SUFFIX,almalinux.org
+  - DOMAIN-SUFFIX,centos.org
+  - DOMAIN-SUFFIX,suse.com
+  - DOMAIN-SUFFIX,slackware.com
+  - DOMAIN-SUFFIX,postmarketos.org
+  - DOMAIN-SUFFIX,elementary.io
+  - DOMAIN-SUFFIX,system76.com
+  - DOMAIN-SUFFIX,zorin.com
+  - DOMAIN-SUFFIX,mxlinux.org
+  - DOMAIN-SUFFIX,devuan.org
+  - DOMAIN-SUFFIX,parrotsec.org
+  - DOMAIN-SUFFIX,garudalinux.org
+  - DOMAIN-SUFFIX,endeavouros.com
+  - DOMAIN-SUFFIX,artixlinux.org
+  - DOMAIN-SUFFIX,cachyos.org
+  - DOMAIN-SUFFIX,bazzite.gg
+  - DOMAIN-SUFFIX,mageia.org
+  - DOMAIN-SUFFIX,chimera-linux.org
+  - DOMAIN-SUFFIX,mobian.org
+  - DOMAIN-SUFFIX,blackarch.org
+  - DOMAIN-SUFFIX,antixlinux.com
+  - DOMAIN-SUFFIX,pclinuxos.com
+  - DOMAIN-SUFFIX,archlinuxarm.org
+  - DOMAIN-SUFFIX,pkgbuild.com
+  - DOMAIN-SUFFIX,linux.org
+  - DOMAIN-SUFFIX,linuxfoundation.org
+  - DOMAIN-SUFFIX,distrowatch.com
+  - DOMAIN-SUFFIX,rubygems.org
+  - DOMAIN-SUFFIX,packagist.org
+  - DOMAIN-SUFFIX,rustup.rs
+  - DOMAIN-SUFFIX,kubernetes.io
+  - DOMAIN-SUFFIX,k8s.io
+  - DOMAIN-SUFFIX,helm.sh
+  - DOMAIN-SUFFIX,proxmox.com
+  - DOMAIN-SUFFIX,openstack.org
+  - DOMAIN-SUFFIX,ceph.io
+  - DOMAIN-SUFFIX,qemu.org
+  - DOMAIN-SUFFIX,systemd.io
+  - DOMAIN-SUFFIX,x.org
+  - DOMAIN-SUFFIX,mesa3d.org
+  - DOMAIN-SUFFIX,pipewire.org
+  - DOMAIN-SUFFIX,wireguard.com
+  - DOMAIN-SUFFIX,appimage.org

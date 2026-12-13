@@ -208,3 +208,6 @@ payload:
   - DOMAIN-SUFFIX,doudian.com
   - DOMAIN-SUFFIX,juliangyinqing.com
   - DOMAIN-SUFFIX,xingtu.cn
+  # --- 2026-12-13 08:57 +08 ---
+  - DOMAIN-SUFFIX,pico-interactive.com
+  - DOMAIN-SUFFIX,picovr.com

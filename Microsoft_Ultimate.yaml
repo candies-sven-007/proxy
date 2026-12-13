@@ -1301,3 +1301,7 @@ payload:
   - DOMAIN-SUFFIX,msxiaobing.com
   - PROCESS-NAME,com.microsoft.copilot  # Android Microsoft Copilot
   - PROCESS-NAME,Copilot.exe  # Windows Copilot app
+  # --- 2026-12-13 08:57 +08 ---
+  - DOMAIN-SUFFIX,microsoft.ai
+  - DOMAIN-SUFFIX,visio.com
+  - DOMAIN-SUFFIX,bingplaces.com

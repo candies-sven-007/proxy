@@ -496,3 +496,5 @@ payload:
   - DOMAIN-SUFFIX,litho.dev
   - DOMAIN-SUFFIX,texturegroup.org
   - DOMAIN-SUFFIX,yogalayout.dev
+  # --- 2026-12-13 08:57 +08 ---
+  - DOMAIN-SUFFIX,workrooms.com

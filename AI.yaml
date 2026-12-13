@@ -1181,3 +1181,26 @@ payload:
   - DOMAIN-SUFFIX,ima.qq.com
   - DOMAIN-SUFFIX,lightricks.com
   - PROCESS-NAME,com.lightricks.Facetune2
+  # --- 2026-12-13 08:57 +08 ---
+  - DOMAIN-SUFFIX,reflection.ai
+  - DOMAIN-SUFFIX,hebbia.com
+  - DOMAIN-SUFFIX,reve.com
+  - DOMAIN-SUFFIX,submagic.co
+  - DOMAIN-SUFFIX,greptile.com
+  - DOMAIN-SUFFIX,tapnow.ai
+  - DOMAIN-SUFFIX,kaze.ai
+  - DOMAIN-SUFFIX,ggml.ai
+  - DOMAIN-SUFFIX,openxlab.org.cn
+  - DOMAIN-SUFFIX,iflytek.com
+  - DOMAIN-SUFFIX,megvii.com
+  - DOMAIN-SUFFIX,cloudwalk.com
+  - DOMAIN-SUFFIX,tray.ai
+  - DOMAIN-SUFFIX,gumloop.com
+  - DOMAIN-SUFFIX,openinterpreter.com
+  - DOMAIN-SUFFIX,cody.dev
+  - DOMAIN,comate.baidu.com
+  - DOMAIN,bailian.aliyun.com
+  - DOMAIN,ernie.baidu.com
+  - PROCESS-NAME,com.zhipu.chatglm
+  - PROCESS-NAME,cn.yuewen.ywapp
+  - PROCESS-NAME,com.minimax.code
