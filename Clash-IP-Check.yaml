@@ -224,3 +224,10 @@ payload:
   - DOMAIN,ipqualitycheck.com
   - DOMAIN,ipdetective.io
   - DOMAIN,minfraud.maxmind.com
+  # --- 2026-12-15 08:57 +08 ---
+  - DOMAIN,dnschecker.org
+  - DOMAIN,ping.eu
+  - DOMAIN,portchecker.co
+  - DOMAIN,yougetsignal.com
+  - DOMAIN,canyouseeme.org
+  - DOMAIN,ipfingerprints.com

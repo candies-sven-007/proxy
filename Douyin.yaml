@@ -211,3 +211,5 @@ payload:
   # --- 2026-12-13 08:57 +08 ---
   - DOMAIN-SUFFIX,pico-interactive.com
   - DOMAIN-SUFFIX,picovr.com
+  # --- 2026-12-15 08:57 +08 ---
+  - DOMAIN-SUFFIX,doudian.cn

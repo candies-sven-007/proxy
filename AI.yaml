@@ -1204,3 +1204,17 @@ payload:
   - PROCESS-NAME,com.zhipu.chatglm
   - PROCESS-NAME,cn.yuewen.ywapp
   - PROCESS-NAME,com.minimax.code
+  # --- 2026-12-15 08:57 +08 ---
+  - DOMAIN-SUFFIX,parallel.ai
+  - DOMAIN-SUFFIX,skyvern.com
+  - DOMAIN-SUFFIX,morphic.com
+  - DOMAIN-SUFFIX,mobvoi.com
+  - DOMAIN-SUFFIX,openbmb.org
+  - DOMAIN-SUFFIX,openbmb.cn
+  - DOMAIN-SUFFIX,wisemodel.cn
+  - DOMAIN-SUFFIX,outset.ai
+  - DOMAIN-SUFFIX,zo.computer
+  - DOMAIN-SUFFIX,giga.ai
+  - DOMAIN-SUFFIX,anthropic.ai
+  - DOMAIN-SUFFIX,heygen.ai
+  - PROCESS-NAME,com.vidu.oversea

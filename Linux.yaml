@@ -78,3 +78,26 @@ payload:
   - DOMAIN-SUFFIX,pipewire.org
   - DOMAIN-SUFFIX,wireguard.com
   - DOMAIN-SUFFIX,appimage.org
+  # --- 2026-12-15 08:57 +08 ---
+  - DOMAIN-SUFFIX,talos.dev
+  - DOMAIN-SUFFIX,flatcar.org
+  - DOMAIN-SUFFIX,bottlerocket.dev
+  - DOMAIN-SUFFIX,openeuler.org
+  - DOMAIN-SUFFIX,deepin.org
+  - DOMAIN-SUFFIX,armbian.com
+  - DOMAIN-SUFFIX,dietpi.com
+  - DOMAIN-SUFFIX,kairos.io
+  - DOMAIN-SUFFIX,vanillaos.org
+  - DOMAIN-SUFFIX,blendos.co
+  - DOMAIN-SUFFIX,containerd.io
+  - DOMAIN-SUFFIX,podman.io
+  - DOMAIN-SUFFIX,cri-o.io
+  - DOMAIN-SUFFIX,opencontainers.org
+  - DOMAIN-SUFFIX,cncf.io
+  - DOMAIN-SUFFIX,etcd.io
+  - DOMAIN-SUFFIX,rancher.com
+  - DOMAIN-SUFFIX,k3s.io
+  - DOMAIN-SUFFIX,rke2.io
+  - DOMAIN-SUFFIX,goharbor.io
+  - DOMAIN-SUFFIX,raspberrypi.com
+  - DOMAIN-SUFFIX,raspberrypi.org
