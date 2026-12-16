@@ -1218,3 +1218,25 @@ payload:
   - DOMAIN-SUFFIX,anthropic.ai
   - DOMAIN-SUFFIX,heygen.ai
   - PROCESS-NAME,com.vidu.oversea
+  # --- 2026-12-16 09:25 +08 ---
+  - DOMAIN-SUFFIX,11x.ai
+  - DOMAIN-SUFFIX,adept.ai
+  - DOMAIN-SUFFIX,agilityrobotics.com
+  - DOMAIN-SUFFIX,anam.ai
+  - DOMAIN-SUFFIX,apptronik.com
+  - DOMAIN-SUFFIX,artisan.co
+  - DOMAIN-SUFFIX,cherryai.com
+  - DOMAIN-SUFFIX,crescendo.ai
+  - DOMAIN-SUFFIX,e2b.dev
+  - DOMAIN-SUFFIX,etched.com
+  - DOMAIN-SUFFIX,kilo.ai
+  - DOMAIN-SUFFIX,mureka.ai
+  - DOMAIN-SUFFIX,ollama.ai
+  - DOMAIN-SUFFIX,reka.ai
+  - DOMAIN-SUFFIX,sanctuary.ai
+  - DOMAIN-SUFFIX,sillytavern.app
+  - DOMAIN-SUFFIX,ssi.inc
+  - DOMAIN-SUFFIX,tacit.ai
+  - DOMAIN-SUFFIX,tavus.io
+  - DOMAIN-SUFFIX,waabi.ai
+  - DOMAIN-SUFFIX,wayve.ai

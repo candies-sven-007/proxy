@@ -213,3 +213,7 @@ payload:
   - DOMAIN-SUFFIX,picovr.com
   # --- 2026-12-15 08:57 +08 ---
   - DOMAIN-SUFFIX,doudian.cn
+  # --- 2026-12-16 09:25 +08 ---
+  - DOMAIN-SUFFIX,byteplusapi.com
+  - DOMAIN-SUFFIX,pipix.com
+  - DOMAIN-SUFFIX,zhuxiaobang.com

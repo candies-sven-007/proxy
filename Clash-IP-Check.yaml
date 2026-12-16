@@ -231,3 +231,19 @@ payload:
   - DOMAIN,yougetsignal.com
   - DOMAIN,canyouseeme.org
   - DOMAIN,ipfingerprints.com
+  # --- 2026-12-16 09:25 +08 ---
+  - DOMAIN,bgp.he.net
+  - DOMAIN,bgp.tools
+  - DOMAIN,dnscheck.tools
+  - DOMAIN,globalping.io
+  - DOMAIN,intodns.com
+  - DOMAIN,ipfind.co
+  - DOMAIN,multirbl.valli.org
+  - DOMAIN,mxtoolbox.com
+  - DOMAIN,spamhaus.org
+  - DOMAIN,viewdns.info
+  - DOMAIN,whatsmydns.net
+  - DOMAIN,who.is
+  - DOMAIN-SUFFIX,apnic.net
+  - DOMAIN-SUFFIX,arin.net
+  - DOMAIN-SUFFIX,ripe.net

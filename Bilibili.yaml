@@ -186,3 +186,8 @@ payload:
   # --- 2026-12-10 08:57 +08 ---
   - DOMAIN-SUFFIX,bilibili.co.th
   - DOMAIN-SUFFIX,bilibilijj.com
+  # --- 2026-12-16 09:25 +08 ---
+  - DOMAIN-SUFFIX,maoer.com
+  - DOMAIN-SUFFIX,missevan.com
+  - PROCESS-NAME,cn.missevan
+  - PROCESS-NAME,com.missevan.oversea

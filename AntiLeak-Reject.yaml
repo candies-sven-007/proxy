@@ -20,3 +20,5 @@ payload:
   - DOMAIN,api.beacondb.net
   - DOMAIN,geoip.ubuntu.com
   - DOMAIN,geoip.fedoraproject.org
+  # --- 2026-12-16 09:25 +08 ---
+  - DOMAIN-SUFFIX,beacondb.net

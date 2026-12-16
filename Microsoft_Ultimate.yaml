@@ -1305,3 +1305,6 @@ payload:
   - DOMAIN-SUFFIX,microsoft.ai
   - DOMAIN-SUFFIX,visio.com
   - DOMAIN-SUFFIX,bingplaces.com
+  # --- 2026-12-16 09:25 +08 ---
+  - DOMAIN-SUFFIX,nuance.com
+  - DOMAIN-SUFFIX,powerplatform.com

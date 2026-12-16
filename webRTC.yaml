@@ -191,3 +191,10 @@ payload:
   - DOMAIN,turn.dyte.io
   # --- 2026-12-13 08:57 +08 ---
   - DOMAIN,turn.8x8.vc
+  # --- 2026-12-16 09:25 +08 ---
+  - DOMAIN,rtc.daily.co
+  - DOMAIN,sfu.livekit.cloud
+  - DOMAIN,turn.bistri.com
+  - DOMAIN,turn.huddle01.com
+  - DOMAIN,turn.simplex.chat
+  - DOMAIN,turn.videosdk.live
