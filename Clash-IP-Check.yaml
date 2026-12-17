@@ -247,3 +247,11 @@ payload:
   - DOMAIN-SUFFIX,apnic.net
   - DOMAIN-SUFFIX,arin.net
   - DOMAIN-SUFFIX,ripe.net
+  # --- 2026-12-17 08:57 +08 ---
+  - DOMAIN,domaintools.com
+  - DOMAIN,iana.org
+  - DOMAIN,whois.com
+  - DOMAIN,whoisrequest.com
+  - DOMAIN,whoxy.com
+  - DOMAIN-SUFFIX,afrinic.net
+  - DOMAIN-SUFFIX,lacnic.net

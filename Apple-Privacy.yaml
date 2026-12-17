@@ -15,3 +15,5 @@ payload:
   - DOMAIN,apple-relay.apple.com
   # --- 2026-12-16 09:25 +08 ---
   - DOMAIN,privacy.apple.com
+  # --- 2026-12-17 08:57 +08 ---
+  - DOMAIN,doh.dns.apple.com

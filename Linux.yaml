@@ -175,3 +175,33 @@ payload:
   - DOMAIN-SUFFIX,xenproject.org
   - DOMAIN-SUFFIX,xfce.org
   - DOMAIN-SUFFIX,zotregistry.dev
+  # --- 2026-12-17 08:57 +08 ---
+  - DOMAIN,lightwhale.asklandd.dk
+  - DOMAIN-SUFFIX,bodhilinux.com
+  - DOMAIN-SUFFIX,caine-live.net
+  - DOMAIN-SUFFIX,calculate-linux.org
+  - DOMAIN-SUFFIX,casaos.io
+  - DOMAIN-SUFFIX,crunchbangplusplus.org
+  - DOMAIN-SUFFIX,edubuntu.org
+  - DOMAIN-SUFFIX,exherbo.org
+  - DOMAIN-SUFFIX,ferenos.com
+  - DOMAIN-SUFFIX,funtoo.org
+  - DOMAIN-SUFFIX,kubuntu.org
+  - DOMAIN-SUFFIX,lubuntu.me
+  - DOMAIN-SUFFIX,lunar-linux.org
+  - DOMAIN-SUFFIX,nethserver.org
+  - DOMAIN-SUFFIX,openmediavault.org
+  - DOMAIN-SUFFIX,porteus.org
+  - DOMAIN-SUFFIX,regolith-desktop.com
+  - DOMAIN-SUFFIX,sparkylinux.org
+  - DOMAIN-SUFFIX,start9.com
+  - DOMAIN-SUFFIX,thinstation.org
+  - DOMAIN-SUFFIX,tuxedocomputers.com
+  - DOMAIN-SUFFIX,ubuntu-mate.org
+  - DOMAIN-SUFFIX,ubuntubudgie.org
+  - DOMAIN-SUFFIX,ubuntucinnamon.org
+  - DOMAIN-SUFFIX,ubuntukylin.com
+  - DOMAIN-SUFFIX,ubuntustudio.org
+  - DOMAIN-SUFFIX,umbrel.com
+  - DOMAIN-SUFFIX,univention.com
+  - DOMAIN-SUFFIX,xubuntu.org

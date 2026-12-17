@@ -1240,3 +1240,48 @@ payload:
   - DOMAIN-SUFFIX,tavus.io
   - DOMAIN-SUFFIX,waabi.ai
   - DOMAIN-SUFFIX,wayve.ai
+  # --- 2026-12-17 08:57 +08 ---
+  - DOMAIN-SUFFIX,appliedintuition.com
+  - DOMAIN-SUFFIX,arcade.dev
+  - DOMAIN-SUFFIX,argil.ai
+  - DOMAIN-SUFFIX,aurora.tech
+  - DOMAIN-SUFFIX,ayarlabs.com
+  - DOMAIN-SUFFIX,brainchip.com
+  - DOMAIN-SUFFIX,composio.dev
+  - DOMAIN-SUFFIX,covariant.ai
+  - DOMAIN-SUFFIX,d-matrix.ai
+  - DOMAIN-SUFFIX,daytona.io
+  - DOMAIN-SUFFIX,dexterity.ai
+  - DOMAIN-SUFFIX,fractile.com
+  - DOMAIN-SUFFIX,furiosa.ai
+  - DOMAIN-SUFFIX,gatik.ai
+  - DOMAIN-SUFFIX,generalist.ai
+  - DOMAIN-SUFFIX,graphcore.ai
+  - DOMAIN-SUFFIX,hailo.ai
+  - DOMAIN-SUFFIX,handshake.ai
+  - DOMAIN-SUFFIX,hyperagent.com
+  - DOMAIN-SUFFIX,kaedim.com
+  - DOMAIN-SUFFIX,layer.ai
+  - DOMAIN-SUFFIX,lightmatter.com
+  - DOMAIN-SUFFIX,locusrobotics.com
+  - DOMAIN-SUFFIX,maymobility.com
+  - DOMAIN-SUFFIX,mercor.com
+  - DOMAIN-SUFFIX,micro1.ai
+  - DOMAIN-SUFFIX,mimic.ai
+  - DOMAIN-SUFFIX,nuro.ai
+  - DOMAIN-SUFFIX,pony.ai
+  - DOMAIN-SUFFIX,positron.ai
+  - DOMAIN-SUFFIX,quadric.io
+  - DOMAIN-SUFFIX,rebellions.ai
+  - DOMAIN-SUFFIX,scenario.gg
+  - DOMAIN-SUFFIX,skild.ai
+  - DOMAIN-SUFFIX,starship.xyz
+  - DOMAIN-SUFFIX,steel.dev
+  - DOMAIN-SUFFIX,sunday.ai
+  - DOMAIN-SUFFIX,syntiant.com
+  - DOMAIN-SUFFIX,tenstorrent.com
+  - DOMAIN-SUFFIX,tryjuice.ai
+  - DOMAIN-SUFFIX,turing.com
+  - DOMAIN-SUFFIX,valyu.network
+  - DOMAIN-SUFFIX,weride.ai
+  - PROCESS-NAME,com.FormaGrid.HyperagentMobile

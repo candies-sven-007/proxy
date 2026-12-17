@@ -505,3 +505,6 @@ payload:
   - DOMAIN-SUFFIX,reasonml.org
   - DOMAIN-SUFFIX,rescript-lang.org
   - DOMAIN-SUFFIX,zstd.net
+  # --- 2026-12-17 08:57 +08 ---
+  - DOMAIN-SUFFIX,ego4d-data.org
+  - DOMAIN-SUFFIX,projectaria.com

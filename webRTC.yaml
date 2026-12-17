@@ -198,3 +198,8 @@ payload:
   - DOMAIN,turn.huddle01.com
   - DOMAIN,turn.simplex.chat
   - DOMAIN,turn.videosdk.live
+  # --- 2026-12-17 08:57 +08 ---
+  - DOMAIN,janus.conf.meetecho.com
+  - DOMAIN,turnserver.appearin.net
+  - DOMAIN,xirsys.com
+  - DOMAIN-SUFFIX,webrtc.org

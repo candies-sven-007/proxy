@@ -217,3 +217,8 @@ payload:
   - DOMAIN-SUFFIX,byteplusapi.com
   - DOMAIN-SUFFIX,pipix.com
   - DOMAIN-SUFFIX,zhuxiaobang.com
+  # --- 2026-12-17 08:57 +08 ---
+  - DOMAIN,qianchuan.jinritemai.com
+  - DOMAIN-SUFFIX,volces.com
+  - PROCESS-NAME,com.luna.music
+  - PROCESS-NAME,com.soda.music
