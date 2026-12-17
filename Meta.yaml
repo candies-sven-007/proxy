@@ -133,7 +133,6 @@ payload:
   # ==============================
   # Meta 基础设施 / 边缘网络
   # ==============================
-  - DOMAIN-SUFFIX,edgecastcdn.net
   - DOMAIN,star.c10r.facebook.com
   - DOMAIN,mqtt.c10r.facebook.com           # Messenger MQTT 推送
   - DOMAIN,edge-mqtt.facebook.com

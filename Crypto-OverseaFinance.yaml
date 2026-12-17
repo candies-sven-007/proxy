@@ -9256,7 +9256,7 @@ payload:
   - DOMAIN-SUFFIX,brasilbitcoin.com
   - DOMAIN-SUFFIX,brasilbitcoin.com.br
   - DOMAIN-SUFFIX,braspag.com.br
-  - DOMAIN-SUFFIX,brave.com
+  - DOMAIN,brave.com
   - DOMAIN-SUFFIX,brazosccu.org
   - DOMAIN-SUFFIX,brazosstarcu.com
   - DOMAIN-SUFFIX,brb.com.br
