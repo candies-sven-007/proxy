@@ -203,3 +203,6 @@ payload:
   - DOMAIN,turnserver.appearin.net
   - DOMAIN,xirsys.com
   - DOMAIN-SUFFIX,webrtc.org
+  # --- 2026-12-18 10:05 +08 ---
+  - DOMAIN-SUFFIX,agora.io
+  - DOMAIN-SUFFIX,bigbluebutton.org

@@ -1285,3 +1285,12 @@ payload:
   - DOMAIN-SUFFIX,valyu.network
   - DOMAIN-SUFFIX,weride.ai
   - PROCESS-NAME,com.FormaGrid.HyperagentMobile
+  # --- 2026-12-18 10:05 +08 ---
+  - DOMAIN-SUFFIX,agibot.com
+  - DOMAIN-SUFFIX,axelera.ai
+  - DOMAIN-SUFFIX,bearrobotics.ai
+  - DOMAIN-SUFFIX,blaize.com
+  - DOMAIN-SUFFIX,bostondynamics.com
+  - DOMAIN-SUFFIX,bria.ai
+  - DOMAIN-SUFFIX,browser-use.com
+  - DOMAIN-SUFFIX,cerebras.net

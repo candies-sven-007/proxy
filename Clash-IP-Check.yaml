@@ -255,3 +255,6 @@ payload:
   - DOMAIN,whoxy.com
   - DOMAIN-SUFFIX,afrinic.net
   - DOMAIN-SUFFIX,lacnic.net
+  # --- 2026-12-18 10:05 +08 ---
+  - DOMAIN,bot.sannysoft.com
+  - DOMAIN,checkip.com

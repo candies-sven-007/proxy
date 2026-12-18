@@ -205,3 +205,8 @@ payload:
   - DOMAIN-SUFFIX,umbrel.com
   - DOMAIN-SUFFIX,univention.com
   - DOMAIN-SUFFIX,xubuntu.org
+  # --- 2026-12-18 10:05 +08 ---
+  - DOMAIN-SUFFIX,adelielinux.org
+  - DOMAIN-SUFFIX,alnix.org
+  - DOMAIN-SUFFIX,caddyserver.com
+  - DOMAIN-SUFFIX,chaos-mesh.org

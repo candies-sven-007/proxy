@@ -222,3 +222,5 @@ payload:
   - DOMAIN-SUFFIX,volces.com
   - PROCESS-NAME,com.luna.music
   - PROCESS-NAME,com.soda.music
+  # --- 2026-12-18 10:05 +08 ---
+  - PROCESS-NAME,com.ss.android.auto
