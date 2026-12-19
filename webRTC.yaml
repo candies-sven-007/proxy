@@ -206,3 +206,26 @@ payload:
   # --- 2026-12-18 10:05 +08 ---
   - DOMAIN-SUFFIX,agora.io
   - DOMAIN-SUFFIX,bigbluebutton.org
+  # --- 2026-12-19 08:57 +08 ---
+  - DOMAIN,turn.pjsip.org
+  - DOMAIN-SUFFIX,100ms.live
+  - DOMAIN-SUFFIX,antmedia.io
+  - DOMAIN-SUFFIX,bistri.com
+  - DOMAIN-SUFFIX,daily.co
+  - DOMAIN-SUFFIX,dyte.io
+  - DOMAIN-SUFFIX,fishjam.io
+  - DOMAIN-SUFFIX,huddle01.com
+  - DOMAIN-SUFFIX,jitsi.org
+  - DOMAIN-SUFFIX,livekit.io
+  - DOMAIN-SUFFIX,meetecho.com
+  - DOMAIN-SUFFIX,millicast.com
+  - DOMAIN-SUFFIX,opentok.com
+  - DOMAIN-SUFFIX,red5pro.com
+  - DOMAIN-SUFFIX,turnix.io
+  - DOMAIN-SUFFIX,videosdk.live
+  - DOMAIN,meet.jit.si
+  - DOMAIN-SUFFIX,kurento.org
+  - DOMAIN-SUFFIX,mediasoup.org
+  - DOMAIN-SUFFIX,pion.ly
+  - DOMAIN-SUFFIX,tokbox.com
+  - DOMAIN-SUFFIX,whereby.com

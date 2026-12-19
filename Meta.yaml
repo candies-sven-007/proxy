@@ -506,3 +506,7 @@ payload:
   # --- 2026-12-17 08:57 +08 ---
   - DOMAIN-SUFFIX,ego4d-data.org
   - DOMAIN-SUFFIX,projectaria.com
+  # --- 2026-12-19 08:57 +08 ---
+  - DOMAIN-SUFFIX,populationonevr.com
+  - DOMAIN-SUFFIX,ego-exo4d-data.org
+  - DOMAIN-SUFFIX,mapillary.com

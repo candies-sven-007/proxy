@@ -224,3 +224,13 @@ payload:
   - PROCESS-NAME,com.soda.music
   # --- 2026-12-18 10:05 +08 ---
   - PROCESS-NAME,com.ss.android.auto
+  # --- 2026-12-19 08:57 +08 ---
+  - DOMAIN-SUFFIX,fizzo.org
+  - DOMAIN-SUFFIX,limeshorts.com
+  - DOMAIN-SUFFIX,melolo.com
+  - DOMAIN-SUFFIX,pikoshow.com
+  - DOMAIN-SUFFIX,qishui.com
+  - PROCESS-NAME,com.larksuite.meeting
+  - PROCESS-NAME,com.ss.android.ttmd.video
+  - PROCESS-NAME,com.ss.iphone.ttmd.video
+  - PROCESS-NAME,com.worldance.drama
