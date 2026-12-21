@@ -304,3 +304,50 @@ payload:
   - DOMAIN-SUFFIX,varnish-cache.org
   - DOMAIN-SUFFIX,vitess.io
   - DOMAIN-SUFFIX,volcano.sh
+  # --- 2026-12-21 09:10 +08 ---
+  - DOMAIN-SUFFIX,guixsd.org
+  - DOMAIN-SUFFIX,git-scm.com
+  - DOMAIN-SUFFIX,sourceware.org
+  - DOMAIN-SUFFIX,llvm.org
+  - DOMAIN-SUFFIX,rust-lang.org
+  - DOMAIN-SUFFIX,golang.org
+  - DOMAIN-SUFFIX,go.dev
+  - DOMAIN-SUFFIX,python.org
+  - DOMAIN-SUFFIX,nodejs.org
+  - DOMAIN-SUFFIX,pnpm.io
+  - DOMAIN-SUFFIX,bun.sh
+  - DOMAIN-SUFFIX,deno.com
+  - DOMAIN-SUFFIX,deno.land
+  - DOMAIN-SUFFIX,openjdk.org
+  - DOMAIN-SUFFIX,adoptium.net
+  - DOMAIN-SUFFIX,eclipse.org
+  - DOMAIN-SUFFIX,apache.org
+  - DOMAIN-SUFFIX,gradle.org
+  - DOMAIN-SUFFIX,redis.io
+  - DOMAIN-SUFFIX,mongodb.com
+  - DOMAIN-SUFFIX,mysql.com
+  - DOMAIN-SUFFIX,sqlite.org
+  - DOMAIN-SUFFIX,elastic.co
+  - DOMAIN-SUFFIX,opensearch.org
+  - DOMAIN-SUFFIX,clickhouse.com
+  - DOMAIN-SUFFIX,duckdb.org
+  - DOMAIN-SUFFIX,influxdata.com
+  - DOMAIN-SUFFIX,timescale.com
+  - DOMAIN-SUFFIX,cockroachlabs.com
+  - DOMAIN-SUFFIX,yugabyte.com
+  - DOMAIN-SUFFIX,hashicorp.com
+  - DOMAIN-SUFFIX,terraform.io
+  - DOMAIN-SUFFIX,consul.io
+  - DOMAIN-SUFFIX,vagrantup.com
+  - DOMAIN-SUFFIX,virtualbox.org
+  - DOMAIN-SUFFIX,linuxcontainers.org
+  - DOMAIN-SUFFIX,qtile.org
+  - DOMAIN-SUFFIX,xmonad.org
+  - DOMAIN-SUFFIX,openbox.org
+  - DOMAIN-SUFFIX,fluxbox.org
+  - DOMAIN-SUFFIX,icewm.org
+  - DOMAIN-SUFFIX,windowmaker.org
+  - DOMAIN-SUFFIX,fvwm.org
+  - DOMAIN-SUFFIX,herbstluftwm.org
+  - DOMAIN-SUFFIX,archcraft.io
+  - DOMAIN-SUFFIX,getcryst.al

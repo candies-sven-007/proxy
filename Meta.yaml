@@ -510,3 +510,8 @@ payload:
   - DOMAIN-SUFFIX,populationonevr.com
   - DOMAIN-SUFFIX,ego-exo4d-data.org
   - DOMAIN-SUFFIX,mapillary.com
+  # --- 2026-12-21 09:10 +08 ---
+  - PROCESS-NAME,com.facebook.pronest
+  - PROCESS-NAME,com.facebook.creatorstudio
+  - PROCESS-NAME,com.facebook.ember
+  - PROCESS-NAME,com.facebook.wallaby.pulse

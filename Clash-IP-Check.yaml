@@ -292,3 +292,23 @@ payload:
   - DOMAIN,whatsmyipaddress.com
   - DOMAIN,who-dat.as93.net
   - DOMAIN,whoisxmlapi.com
+  # --- 2026-12-21 09:10 +08 ---
+  - DOMAIN,speedtest.net
+  - DOMAIN,fast.com
+  - DOMAIN,nperf.com
+  - DOMAIN,openspeedtest.com
+  - DOMAIN,librespeed.org
+  - DOMAIN,speedcheck.org
+  - DOMAIN,testmy.net
+  - DOMAIN,bandwidthplace.com
+  - DOMAIN,speedof.me
+  - DOMAIN,dslreports.com
+  - DOMAIN,ipaddressguide.com
+  - DOMAIN,ipaddress.org
+  - DOMAIN,checkip.io
+  - DOMAIN,myip.io
+  - DOMAIN,ip.io
+  - DOMAIN,ip.co
+  - DOMAIN,ipwhois.com
+  - DOMAIN,ipgeolocationapi.com
+  - DOMAIN,whois.ipip.net

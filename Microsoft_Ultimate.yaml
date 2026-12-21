@@ -1318,3 +1318,5 @@ payload:
   - PROCESS-NAME,com.microsoft.launcher
   # --- 2026-12-19 08:57 +08 ---
   - DOMAIN-SUFFIX,vowpalwabbit.org
+  # --- 2026-12-21 09:10 +08 ---
+  - DOMAIN-SUFFIX,deepspeed.ai

@@ -1368,3 +1368,31 @@ payload:
   - DOMAIN-SUFFIX,unitree.com
   - DOMAIN-SUFFIX,untether.ai
   - DOMAIN-SUFFIX,zoox.com
+  # --- 2026-12-21 09:10 +08 ---
+  - DOMAIN-SUFFIX,vestra.ai
+  - DOMAIN-SUFFIX,creatify.ai
+  - DOMAIN-SUFFIX,clickapp.io
+  - DOMAIN-SUFFIX,agentrun.ai
+  - DOMAIN-SUFFIX,gong.io
+  - DOMAIN-SUFFIX,clari.com
+  - DOMAIN-SUFFIX,meetgeek.ai
+  - DOMAIN-SUFFIX,litmaps.com
+  - DOMAIN-SUFFIX,connectedpapers.com
+  - DOMAIN-SUFFIX,openalex.org
+  - DOMAIN-SUFFIX,getzep.com
+  - DOMAIN-SUFFIX,cognee.ai
+  - DOMAIN-SUFFIX,emochi.com
+  - DOMAIN-SUFFIX,linky.ai
+  - DOMAIN-SUFFIX,anduril.com
+  - DOMAIN-SUFFIX,shield.ai
+  - DOMAIN-SUFFIX,palantir.com
+  - DOMAIN-SUFFIX,periodic.com
+  - DOMAIN-SUFFIX,invisible.co
+  - DOMAIN-SUFFIX,saronic.com
+  - DOMAIN-SUFFIX,evolutionaryscale.ai
+  - DOMAIN-SUFFIX,arcinstitute.org
+  - DOMAIN-SUFFIX,chalice.ai
+  - DOMAIN-SUFFIX,pika.art
+  - DOMAIN-SUFFIX,viggle.ai
+  - PROCESS-NAME,com.larus.doubaom
+  - PROCESS-NAME,com.bot.doubaom

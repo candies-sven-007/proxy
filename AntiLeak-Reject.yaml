@@ -22,3 +22,6 @@ payload:
   - DOMAIN,geoip.fedoraproject.org
   # --- 2026-12-16 09:25 +08 ---
   - DOMAIN-SUFFIX,beacondb.net
+  # --- 2026-12-21 09:10 +08 ---
+  - DOMAIN-SUFFIX,positon.xyz
+  - DOMAIN-SUFFIX,reallyfreegeoip.org
