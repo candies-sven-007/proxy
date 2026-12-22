@@ -193,3 +193,8 @@ payload:
   - PROCESS-NAME,com.missevan.oversea
   # --- 2026-12-17 08:57 +08 ---
   - PROCESS-NAME,com.missevan.CatEarFM
+  # --- 2026-12-22 09:39 +08 ---
+  - DOMAIN-SUFFIX,bilibili.de
+  - DOMAIN-SUFFIX,bilibili.fr
+  - DOMAIN-SUFFIX,bilibili.us
+  - DOMAIN-SUFFIX,bilibili.in

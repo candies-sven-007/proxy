@@ -515,3 +515,6 @@ payload:
   - PROCESS-NAME,com.facebook.creatorstudio
   - PROCESS-NAME,com.facebook.ember
   - PROCESS-NAME,com.facebook.wallaby.pulse
+  # --- 2026-12-22 09:39 +08 ---
+  - DOMAIN-SUFFIX,memcached.org
+  - DOMAIN-SUFFIX,camoflaj.com

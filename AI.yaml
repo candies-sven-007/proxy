@@ -1396,3 +1396,20 @@ payload:
   - DOMAIN-SUFFIX,viggle.ai
   - PROCESS-NAME,com.larus.doubaom
   - PROCESS-NAME,com.bot.doubaom
+  # --- 2026-12-22 09:39 +08 ---
+  - DOMAIN-SUFFIX,lambdalabs.com
+  - DOMAIN-SUFFIX,nscale.com
+  - DOMAIN-SUFFIX,sfcompute.com
+  - DOMAIN-SUFFIX,hyperstack.cloud
+  - DOMAIN-SUFFIX,paperspace.com
+  - DOMAIN-SUFFIX,riffusion.com
+  - DOMAIN-SUFFIX,ellipsis.dev
+  - DOMAIN-SUFFIX,simli.com
+  - DOMAIN-SUFFIX,reflexrobotics.com
+  - DOMAIN-SUFFIX,clonerobotics.com
+  - DOMAIN-SUFFIX,neura-robotics.com
+  - DOMAIN-SUFFIX,hyperaccel.ai
+  - DOMAIN-SUFFIX,matx.com
+  - DOMAIN-SUFFIX,taalas.com
+  - DOMAIN-SUFFIX,lightmatter.co
+  - DOMAIN-SUFFIX,celestial.ai

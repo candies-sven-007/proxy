@@ -238,3 +238,8 @@ payload:
   - DOMAIN-SUFFIX,nuverse.com
   - PROCESS-NAME,com.sup.android.superb
   - PROCESS-NAME,com.f100.android
+  # --- 2026-12-22 09:39 +08 ---
+  - DOMAIN-SUFFIX,jinritemai.com
+  - PROCESS-NAME,com.ss.android.merchant
+  - PROCESS-NAME,com.ss.android.ugc.lifeservices
+  - PROCESS-NAME,com.ss.android.ugc.aweme.mobile

@@ -238,3 +238,55 @@ payload:
   - DOMAIN-SUFFIX,mux.com
   - DOMAIN-SUFFIX,vonage.com
   - DOMAIN-SUFFIX,bandwidth.com
+  # --- 2026-12-22 09:39 +08 ---
+  - DOMAIN-SUFFIX,twilio.com
+  - DOMAIN-SUFFIX,plivo.com
+  - DOMAIN-SUFFIX,telnyx.com
+  - DOMAIN-SUFFIX,signalwire.com
+  - DOMAIN-SUFFIX,3cx.com
+  - DOMAIN-SUFFIX,jami.net
+  - DOMAIN-SUFFIX,simplex.chat
+  - DOMAIN-SUFFIX,element.io
+  - DOMAIN-SUFFIX,matrix.org
+  - DOMAIN-SUFFIX,zoom.us
+  - DOMAIN-SUFFIX,webex.com
+  - DOMAIN-SUFFIX,goto.com
+  - DOMAIN-SUFFIX,gotomeeting.com
+  - DOMAIN-SUFFIX,ringcentral.com
+  - DOMAIN-SUFFIX,dialpad.com
+  - DOMAIN-SUFFIX,pexip.com
+  - DOMAIN-SUFFIX,trueconf.com
+  - DOMAIN-SUFFIX,phenixrts.com
+  - DOMAIN-SUFFIX,nanocosmos.de
+  - DOMAIN-SUFFIX,haivision.com
+  - DOMAIN-SUFFIX,kaleyra.com
+  - DOMAIN-SUFFIX,sinch.com
+  - DOMAIN-SUFFIX,infobip.com
+  - DOMAIN-SUFFIX,nextiva.com
+  - DOMAIN-SUFFIX,aircall.io
+  - DOMAIN-SUFFIX,justcall.io
+  - DOMAIN-SUFFIX,cloudtalk.io
+  - DOMAIN-SUFFIX,talkdesk.com
+  - DOMAIN-SUFFIX,genesys.com
+  - DOMAIN-SUFFIX,five9.com
+  - DOMAIN-SUFFIX,avaya.com
+  - DOMAIN-SUFFIX,mitel.com
+  - DOMAIN-SUFFIX,yealink.com
+  - DOMAIN-SUFFIX,grandstream.com
+  - DOMAIN-SUFFIX,fanvil.com
+  - DOMAIN-SUFFIX,snom.com
+  - DOMAIN-SUFFIX,audiocodes.com
+  - DOMAIN-SUFFIX,ribboncommunications.com
+  - DOMAIN-SUFFIX,kamailio.org
+  - DOMAIN-SUFFIX,opensips.org
+  - DOMAIN-SUFFIX,freeswitch.org
+  - DOMAIN-SUFFIX,asterisk.org
+  - DOMAIN-SUFFIX,pjsip.org
+  - DOMAIN-SUFFIX,linphone.org
+  - DOMAIN-SUFFIX,zoiper.com
+  - DOMAIN-SUFFIX,microsip.org
+  - DOMAIN-SUFFIX,mumble.info
+  - DOMAIN-SUFFIX,teamspeak.com
+  - DOMAIN-SUFFIX,coturn.org
+  - DOMAIN-SUFFIX,8x8.com
+  - DOMAIN-SUFFIX,lifesize.com

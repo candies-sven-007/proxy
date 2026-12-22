@@ -312,3 +312,18 @@ payload:
   - DOMAIN,ipwhois.com
   - DOMAIN,ipgeolocationapi.com
   - DOMAIN,whois.ipip.net
+  # --- 2026-12-22 09:39 +08 ---
+  - DOMAIN-SUFFIX,peeringdb.com
+  - DOMAIN-SUFFIX,ookla.com
+  - DOMAIN-SUFFIX,speedtest.cn
+  - DOMAIN-SUFFIX,measurementlab.net
+  - DOMAIN-SUFFIX,opensignal.com
+  - DOMAIN-SUFFIX,rootmetrics.com
+  - DOMAIN-SUFFIX,dnsviz.net
+  - DOMAIN-SUFFIX,dnsperf.com
+  - DOMAIN-SUFFIX,zonemaster.net
+  - DOMAIN-SUFFIX,dnsstuff.com
+  - DOMAIN-SUFFIX,internic.net
+  - DOMAIN,whois.iana.org
+  - PROCESS-NAME,org.zwanoo.android.speedtest
+  - PROCESS-NAME,com.nperf.tester
