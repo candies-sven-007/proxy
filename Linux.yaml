@@ -436,3 +436,11 @@ payload:
   - DOMAIN-SUFFIX,sourcehut.org
   - DOMAIN-SUFFIX,sr.ht
   - DOMAIN-SUFFIX,pagure.io
+  # --- 2026-12-23 09:53 +08 ---
+  - DOMAIN-SUFFIX,biglinux.com.br
+  - DOMAIN-SUFFIX,clonezilla.org
+  - DOMAIN-SUFFIX,finnix.org
+  - DOMAIN-SUFFIX,nura.eco
+  - DOMAIN-SUFFIX,ryoku.dev
+  - DOMAIN-SUFFIX,slax.org
+  - DOMAIN-SUFFIX,vaevictisos.org

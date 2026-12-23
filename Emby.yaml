@@ -23,3 +23,5 @@ payload:
   - PROCESS-NAME,emby-server  # Linux + Emby Server 启动器/服务名（emby-server.service 的 ExecStart=/opt/emby-server/bin/emby-server；真正跑流量的是上面的 EmbyServer，这条是次选）
   # --- 2026-12-07 08:56 +08 ---
   - PROCESS-NAME,Emby
+  # --- 2026-12-23 09:53 +08 ---
+  - DOMAIN-SUFFIX,emby.com

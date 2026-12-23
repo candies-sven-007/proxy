@@ -1327,3 +1327,5 @@ payload:
   - PROCESS-NAME,com.microsoft.microsoftsolitairecollection
   - PROCESS-NAME,com.microsoft.amp.apps.bingnews
   - PROCESS-NAME,com.microsoft.msapps
+  # --- 2026-12-23 09:53 +08 ---
+  - DOMAIN-SUFFIX,microsoft.design

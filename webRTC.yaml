@@ -290,3 +290,17 @@ payload:
   - DOMAIN-SUFFIX,coturn.org
   - DOMAIN-SUFFIX,8x8.com
   - DOMAIN-SUFFIX,lifesize.com
+  # --- 2026-12-23 09:53 +08 ---
+  - DOMAIN-SUFFIX,anveo.com
+  - DOMAIN-SUFFIX,bird.com
+  - DOMAIN-SUFFIX,callcentric.com
+  - DOMAIN-SUFFIX,cm.com
+  - DOMAIN-SUFFIX,didww.com
+  - DOMAIN-SUFFIX,eturnal.net
+  - DOMAIN-SUFFIX,eyeson.team
+  - DOMAIN-SUFFIX,flowroute.com
+  - DOMAIN-SUFFIX,messagebird.com
+  - DOMAIN-SUFFIX,sipgate.de
+  - DOMAIN-SUFFIX,talky.io
+  - DOMAIN-SUFFIX,voip.ms
+  - DOMAIN-SUFFIX,voxbone.com

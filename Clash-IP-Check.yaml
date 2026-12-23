@@ -327,3 +327,8 @@ payload:
   - DOMAIN,whois.iana.org
   - PROCESS-NAME,org.zwanoo.android.speedtest
   - PROCESS-NAME,com.nperf.tester
+  # --- 2026-12-23 09:53 +08 ---
+  - DOMAIN,ipthreat.net
+  - DOMAIN,omnibus.tools
+  - DOMAIN,pixellize.io
+  - DOMAIN,upterno.com

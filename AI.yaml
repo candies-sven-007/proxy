@@ -1413,3 +1413,9 @@ payload:
   - DOMAIN-SUFFIX,taalas.com
   - DOMAIN-SUFFIX,lightmatter.co
   - DOMAIN-SUFFIX,celestial.ai
+  # --- 2026-12-23 09:53 +08 ---
+  - DOMAIN-SUFFIX,gestalt.stream
+  - DOMAIN-SUFFIX,groundbox.dev
+  - DOMAIN-SUFFIX,magicpath.ai
+  - DOMAIN-SUFFIX,sonilo.com
+  - DOMAIN-SUFFIX,talp.ai

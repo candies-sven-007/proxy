@@ -198,3 +198,10 @@ payload:
   - DOMAIN-SUFFIX,bilibili.fr
   - DOMAIN-SUFFIX,bilibili.us
   - DOMAIN-SUFFIX,bilibili.in
+  # --- 2026-12-23 09:53 +08 ---
+  - DOMAIN-SUFFIX,bilibili.ca
+  - DOMAIN-SUFFIX,bilibili.co.uk
+  - DOMAIN-SUFFIX,bilibili.com.au
+  - DOMAIN-SUFFIX,bilibili.com.ph
+  - DOMAIN-SUFFIX,bilibili.es
+  - DOMAIN-SUFFIX,bilibilicomic.com

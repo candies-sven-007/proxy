@@ -518,3 +518,5 @@ payload:
   # --- 2026-12-22 09:39 +08 ---
   - DOMAIN-SUFFIX,memcached.org
   - DOMAIN-SUFFIX,camoflaj.com
+  # --- 2026-12-23 09:53 +08 ---
+  - DOMAIN-SUFFIX,edits.com
