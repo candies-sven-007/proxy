@@ -1419,3 +1419,8 @@ payload:
   - DOMAIN-SUFFIX,magicpath.ai
   - DOMAIN-SUFFIX,sonilo.com
   - DOMAIN-SUFFIX,talp.ai
+  # --- 2026-12-24 10:01 +08 ---
+  - DOMAIN-SUFFIX,dark.ai
+  - DOMAIN-SUFFIX,ether.dev
+  - DOMAIN-SUFFIX,gethumanplus.ai
+  - DOMAIN-SUFFIX,potentially.com

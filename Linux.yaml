@@ -444,3 +444,8 @@ payload:
   - DOMAIN-SUFFIX,ryoku.dev
   - DOMAIN-SUFFIX,slax.org
   - DOMAIN-SUFFIX,vaevictisos.org
+  # --- 2026-12-24 10:01 +08 ---
+  - DOMAIN-SUFFIX,spacedlinux.com
+  - DOMAIN-SUFFIX,vailux.de
+  - DOMAIN-SUFFIX,voidstation.de
+  - DOMAIN-SUFFIX,zetrian.org

@@ -29,3 +29,10 @@ payload:
   - DOMAIN-SUFFIX,geoplugin.net
   - DOMAIN-SUFFIX,openbmap.org
   - DOMAIN-SUFFIX,wigle.net
+  # --- 2026-12-24 10:01 +08 ---
+  - DOMAIN-SUFFIX,cellmapper.net
+  - DOMAIN-SUFFIX,combain.com
+  - DOMAIN-SUFFIX,locationapi.org
+  - DOMAIN-SUFFIX,opencellid.org
+  - DOMAIN-SUFFIX,openwlanmap.org
+  - DOMAIN-SUFFIX,unwiredlabs.com

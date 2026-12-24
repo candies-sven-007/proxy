@@ -304,3 +304,9 @@ payload:
   - DOMAIN-SUFFIX,talky.io
   - DOMAIN-SUFFIX,voip.ms
   - DOMAIN-SUFFIX,voxbone.com
+  # --- 2026-12-24 10:01 +08 ---
+  - DOMAIN-SUFFIX,jssip.net
+  - DOMAIN-SUFFIX,l7mp.io
+  - DOMAIN-SUFFIX,onsip.com
+  - DOMAIN-SUFFIX,routr.io
+  - DOMAIN-SUFFIX,sipjs.com
