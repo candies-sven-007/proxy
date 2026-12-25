@@ -449,3 +449,9 @@ payload:
   - DOMAIN-SUFFIX,vailux.de
   - DOMAIN-SUFFIX,voidstation.de
   - DOMAIN-SUFFIX,zetrian.org
+  # --- 2026-12-25 09:02 +08 ---
+  - DOMAIN-SUFFIX,archbang.org
+  - DOMAIN-SUFFIX,archman.org
+  - DOMAIN,caramos.vietnamlinuxfamily.net
+  - DOMAIN-SUFFIX,kiroproject.be
+  - DOMAIN-SUFFIX,oreonhq.com

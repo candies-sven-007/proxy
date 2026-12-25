@@ -205,3 +205,6 @@ payload:
   - DOMAIN-SUFFIX,bilibili.com.ph
   - DOMAIN-SUFFIX,bilibili.es
   - DOMAIN-SUFFIX,bilibilicomic.com
+  # --- 2026-12-25 09:02 +08 ---
+  - DOMAIN-SUFFIX,updream.ai
+  - DOMAIN-SUFFIX,updream.cn

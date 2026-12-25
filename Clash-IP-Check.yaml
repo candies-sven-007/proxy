@@ -335,3 +335,6 @@ payload:
   # --- 2026-12-24 10:01 +08 ---
   - DOMAIN,ipx.ac
   - DOMAIN,privbay.com
+  # --- 2026-12-25 09:02 +08 ---
+  - DOMAIN,anonymiz.com
+  - DOMAIN,todetect.net

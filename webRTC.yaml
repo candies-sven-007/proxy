@@ -310,3 +310,12 @@ payload:
   - DOMAIN-SUFFIX,onsip.com
   - DOMAIN-SUFFIX,routr.io
   - DOMAIN-SUFFIX,sipjs.com
+  # --- 2026-12-25 09:02 +08 ---
+  - DOMAIN-SUFFIX,drachtio.org
+  - DOMAIN-SUFFIX,ekiga.org
+  - DOMAIN-SUFFIX,fonoster.com
+  - DOMAIN-SUFFIX,galene.org
+  - DOMAIN-SUFFIX,jambonz.org
+  - DOMAIN-SUFFIX,resiprocate.org
+  - DOMAIN-SUFFIX,wazo-platform.org
+  - DOMAIN-SUFFIX,yate.ro

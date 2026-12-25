@@ -1424,3 +1424,8 @@ payload:
   - DOMAIN-SUFFIX,ether.dev
   - DOMAIN-SUFFIX,gethumanplus.ai
   - DOMAIN-SUFFIX,potentially.com
+  # --- 2026-12-25 09:02 +08 ---
+  - DOMAIN-SUFFIX,concept.dev
+  - DOMAIN-SUFFIX,inco.ai
+  - DOMAIN-SUFFIX,minoic.ai
+  - DOMAIN-SUFFIX,spectrallabs.ai
