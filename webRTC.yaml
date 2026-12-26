@@ -319,3 +319,7 @@ payload:
   - DOMAIN-SUFFIX,resiprocate.org
   - DOMAIN-SUFFIX,wazo-platform.org
   - DOMAIN-SUFFIX,yate.ro
+  # --- 2026-12-26 09:37 +08 ---
+  - DOMAIN-SUFFIX,baresip.com
+  - DOMAIN-SUFFIX,sipral.org
+  - DOMAIN-SUFFIX,streamcore.ai

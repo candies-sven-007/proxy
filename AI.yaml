@@ -1429,3 +1429,12 @@ payload:
   - DOMAIN-SUFFIX,inco.ai
   - DOMAIN-SUFFIX,minoic.ai
   - DOMAIN-SUFFIX,spectrallabs.ai
+  # --- 2026-12-26 09:37 +08 ---
+  - DOMAIN-SUFFIX,actively.ai
+  - DOMAIN-SUFFIX,atomic.chat
+  - DOMAIN-SUFFIX,genrok.ai
+  - DOMAIN-SUFFIX,gradium.ai
+  - DOMAIN-SUFFIX,nace.ai
+  - DOMAIN-SUFFIX,polymet.ai
+  - DOMAIN-SUFFIX,tencent.ai
+  - DOMAIN-SUFFIX,vorflux.com

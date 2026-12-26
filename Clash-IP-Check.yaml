@@ -338,3 +338,8 @@ payload:
   # --- 2026-12-25 09:02 +08 ---
   - DOMAIN,anonymiz.com
   - DOMAIN,todetect.net
+  # --- 2026-12-26 09:37 +08 ---
+  - DOMAIN,dnsleak.dev
+  - DOMAIN,nulltrace.tokenbeez.com
+  - DOMAIN,vpnleakcheck.com
+  - DOMAIN,vpntesting.com

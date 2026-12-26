@@ -455,3 +455,9 @@ payload:
   - DOMAIN,caramos.vietnamlinuxfamily.net
   - DOMAIN-SUFFIX,kiroproject.be
   - DOMAIN-SUFFIX,oreonhq.com
+  # --- 2026-12-26 09:37 +08 ---
+  - DOMAIN-SUFFIX,aboraos.org
+  - DOMAIN-SUFFIX,coyotelinux.com
+  - DOMAIN-SUFFIX,distrobox.it
+  - DOMAIN-SUFFIX,onix-project.com
+  - DOMAIN-SUFFIX,salixos.org
