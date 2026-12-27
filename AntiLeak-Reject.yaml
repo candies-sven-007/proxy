@@ -38,3 +38,6 @@ payload:
   - DOMAIN-SUFFIX,unwiredlabs.com
   # --- 2026-12-25 09:02 +08 ---
   - DOMAIN-SUFFIX,mylnikov.org
+  # --- 2026-12-27 11:05 +08 ---
+  - DOMAIN-SUFFIX,freegeoip.net
+  - DOMAIN-SUFFIX,ip-info.com

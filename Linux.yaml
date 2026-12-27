@@ -461,3 +461,7 @@ payload:
   - DOMAIN-SUFFIX,distrobox.it
   - DOMAIN-SUFFIX,onix-project.com
   - DOMAIN-SUFFIX,salixos.org
+  # --- 2026-12-27 11:05 +08 ---
+  - DOMAIN-SUFFIX,mazelinux.com.tr
+  - DOMAIN-SUFFIX,mxrepo.com
+  - DOMAIN-SUFFIX,shani.dev

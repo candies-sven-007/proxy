@@ -1438,3 +1438,22 @@ payload:
   - DOMAIN-SUFFIX,polymet.ai
   - DOMAIN-SUFFIX,tencent.ai
   - DOMAIN-SUFFIX,vorflux.com
+  # --- 2026-12-27 11:05 +08 ---
+  - DOMAIN-SUFFIX,agentygg.com
+  - DOMAIN-SUFFIX,airgen.ai
+  - DOMAIN-SUFFIX,amavie.ai
+  - DOMAIN-SUFFIX,ant-ling.com
+  - DOMAIN-SUFFIX,finestructure.ai
+  - DOMAIN-SUFFIX,followbuild.app
+  - DOMAIN-SUFFIX,goodfire.ai
+  - DOMAIN-SUFFIX,goodfire.com
+  - DOMAIN-SUFFIX,inclusion-ai.org
+  - DOMAIN-SUFFIX,lotics.ai
+  - DOMAIN-SUFFIX,musedin.com
+  - DOMAIN-SUFFIX,openjiuwen.com
+  - DOMAIN-SUFFIX,promptsight.app
+  - DOMAIN-SUFFIX,ragav.co
+  - DOMAIN-SUFFIX,rankcaster.ai
+  - DOMAIN-SUFFIX,thinkrail.ai
+  - DOMAIN-SUFFIX,vamiredteam.com
+  - DOMAIN-SUFFIX,voiskey.ai

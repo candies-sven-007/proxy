@@ -343,3 +343,6 @@ payload:
   - DOMAIN,nulltrace.tokenbeez.com
   - DOMAIN,vpnleakcheck.com
   - DOMAIN,vpntesting.com
+  # --- 2026-12-27 11:05 +08 ---
+  - DOMAIN-SUFFIX,ipok.io
+  - DOMAIN-SUFFIX,vpnsmith.com

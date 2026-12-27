@@ -323,3 +323,5 @@ payload:
   - DOMAIN-SUFFIX,baresip.com
   - DOMAIN-SUFFIX,sipral.org
   - DOMAIN-SUFFIX,streamcore.ai
+  # --- 2026-12-27 11:05 +08 ---
+  - DOMAIN-SUFFIX,medialooks.com
