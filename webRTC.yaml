@@ -325,3 +325,6 @@ payload:
   - DOMAIN-SUFFIX,streamcore.ai
   # --- 2026-12-27 11:05 +08 ---
   - DOMAIN-SUFFIX,medialooks.com
+  # --- 2026-12-28 08:56 +08 ---
+  - DOMAIN-SUFFIX,miro.talk
+  - DOMAIN-SUFFIX,mirotalk.com
