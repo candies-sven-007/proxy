@@ -330,3 +330,6 @@ payload:
   - DOMAIN-SUFFIX,mirotalk.com
   # --- 2026-12-30 09:20 +08 ---
   - DOMAIN,www.sreyun.com
+  # --- 2026-12-31 08:57 +08 ---
+  - DOMAIN-SUFFIX,buzzzup.com
+  - DOMAIN-SUFFIX,nullfar.com
