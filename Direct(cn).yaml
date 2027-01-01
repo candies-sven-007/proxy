@@ -34,4 +34,28 @@ payload:
   - DOMAIN-KEYWORD,kimi
   - DOMAIN-KEYWORD,daxuesoutijiang
   - DOMAIN-KEYWORD,edu.cn
+  
+  # 金山 WPS | 保留主进程，补充登录和云存储服务
+  - PROCESS-NAME,wps.exe
+  - PROCESS-NAME,wpscloudsvr.exe
+  - PROCESS-NAME,wps.exe
+  - PROCESS-NAME,HipsDaemon.exe
+
+  # 火绒 | 保留安全服务。托盘和安全中心模块本次未观察到非回环 TCP
+  - PROCESS-NAME,HipsDaemon.exe
+  - PROCESS-NAME,HipsTray.exe
+  - PROCESS-NAME,wsctrlsvc.exe
+
+  # 同方知网 | 仅针对本机 CAJ 后台服务
+  - PROCESS-NAME,CAJSHost.exe
+
+  # 网页示例 | 仅示例站点，未在本次快照中确认访问，不覆盖所有登录、支付和跳转域名
+  - DOMAIN,ipcrs.pbccrc.org.cn
+  - DOMAIN,www.95516.com
+
+  # 人行征信与银联 | 仅在控件自身需要联网时考虑。路径取自本机，换机或升级后需复核
+  - PROCESS-NAME,PBCCRCPassGuardXInput.exe
+  - PROCESS-NAME,PBCCRCPassGuardXInputService.exe
+  - PROCESS-NAME,UPSecurityInput.exe
+  - PROCESS-PATH,C:\WINDOWS\SysWOW64\UPEditNew\UPService.exe
   - IP-CIDR,172.22.67.0/24
